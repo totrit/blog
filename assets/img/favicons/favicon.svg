@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="136" height="136" viewBox="0 0 136 136" fill="#202927">
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="136" viewBox="0 0 136 136" color="#202927">
   <title>Kiwi 风火轮</title>
   <desc>A kiwi bird rides two flaming cross-sections of kiwifruit, one under each foot.</desc>
   <style>
-    @media (prefers-color-scheme: dark) { #bird { fill: #fcfaf5; } }
+    @media (prefers-color-scheme: dark) { :root { color: #fcfaf5; } }
   </style>
   <defs>
-    <g id="seeds">
+    <g id="seeds" fill="#202927">
       <ellipse cy="-9.6" rx="1.35" ry="2.45"/>
       <ellipse cy="-9.6" rx="1.35" ry="2.45" transform="rotate(30)"/>
       <ellipse cy="-9.6" rx="1.35" ry="2.45" transform="rotate(60)"/>
@@ -25,14 +25,16 @@
       <ellipse rx="5" ry="6.5" fill="#fff4c1" transform="rotate(24)"/>
     </g>
   </defs>
-  <use href="#fire" x="47" y="111"/>
-  <use href="#fire" transform="translate(104 103) scale(.78 1)"/>
-  <use href="#wheel" x="47" y="111"/>
-  <use href="#wheel" x="104" y="103"/>
-  <g id="bird" transform="translate(30 0)">
-    <path fill="#e96631" d="M67 19Q83 15 101 19Q104 20 101 21L66 26Z"/>
-    <path d="M28 66 10 88q-3 5 2 5l17-1q2-1 0-3-3-3-10-2l18-18Zm15 2 23 17q2 1 5 0l13-2q3-1 0-3-4-3-14-1L52 60Z"/>
-    <path fill-rule="evenodd" d="M4 54C4 38 16 28 31 24 40 22 41 7 56 7c9 0 16 7 16 16 0 9-7 13-10 22-4 16-13 29-32 29C15 74 4 66 4 54ZM57 19a4 4 0 1 0 8 0 4 4 0 1 0-8 0ZM13 55c3 12 22 12 30-9-9 10-20 15-30 9Z"/>
-    <circle cx="62" cy="18.5" r="2.2"/>
+  <g id="kiwi">
+    <use href="#fire" x="47" y="111"/>
+    <use href="#fire" transform="translate(104 103) scale(.78 1)"/>
+    <use href="#wheel" x="47" y="111"/>
+    <use href="#wheel" x="104" y="103"/>
+    <g fill="currentColor" transform="translate(30 0)">
+      <path fill="#e96631" d="M67 19Q83 15 101 19Q104 20 101 21L66 26Z"/>
+      <path d="M28 66 10 88q-3 5 2 5l17-1q2-1 0-3-3-3-10-2l18-18Zm15 2 23 17q2 1 5 0l13-2q3-1 0-3-4-3-14-1L52 60Z"/>
+      <path fill-rule="evenodd" d="M4 54C4 38 16 28 31 24 40 22 41 7 56 7c9 0 16 7 16 16 0 9-7 13-10 22-4 16-13 29-32 29C15 74 4 66 4 54ZM57 19a4 4 0 1 0 8 0 4 4 0 1 0-8 0ZM13 55c3 12 22 12 30-9-9 10-20 15-30 9Z"/>
+      <circle cx="62" cy="18.5" r="2.2"/>
+    </g>
   </g>
 </svg>

@@ -55,7 +55,7 @@
 <body id="top" lang="en">
   <header class="masthead wrap">
     <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} home">
-      <img src="{{ '/assets/img/favicons/favicon.svg' | relative_url }}" alt="" width="48" height="48">
+      {% include kiwi.html size=48 %}
       <span>{{ site.title | escape }}</span>
     </a>
     <nav aria-label="Main">

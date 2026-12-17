@@ -42,7 +42,7 @@ layout: journal
   {% if essay %}
     <div class="essay-end">
       <a class="more back" href="{{ '/' | relative_url }}">{% include icon.html name='arrow' %} <span data-ui="journal">Journal</span></a>
-      <img src="{{ '/assets/img/favicons/favicon.svg' | relative_url }}" width="38" height="38" alt="">
+      {% include kiwi.html size=38 %}
       <a class="more top" href="#top"><span data-ui="top">Back to top</span> {% include icon.html name='arrow' %}</a>
     </div>
   {% endif %}

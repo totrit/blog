@@ -128,5 +128,5 @@
   .essay-end .more { gap: 4px; font-size: 13px; }
 }
 @media (max-width: 300px) {
-  .essay-end img { width: 26px; height: auto; }
+  .essay-end .kiwi { width: 26px; height: auto; }
 }
