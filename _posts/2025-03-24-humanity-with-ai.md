@@ -1,5 +1,6 @@
 ---
 title: 人工智能洪流中社畜们的前景和应对
+lang: zh-Hans
 date: 2025-03-24 23:35:00 +1100
 categories: [Life]
 tags: [ai, work, job, robotics, ubi, game, vr]

@@ -1,0 +1,23 @@
+---
+layout: journal
+---
+<section class="intro">
+  {% assign words = site.title | split: ' ' %}
+  <div>
+    <h1>{{ words | pop | join: ' ' | escape }} <em>{{ words | last | escape }}</em></h1>
+    <p data-ui="tagline">{{ site.tagline | escape }}</p>
+    <a class="byline" href="{{ '/about/' | relative_url }}"><span data-ui="by">by</span> {{ site.social.name | escape }}</a>
+  </div>
+  <img src="{{ '/assets/journal/harbour.svg' | relative_url }}" alt="A pen sketch of a ferry crossing Sydney Harbour at sunset">
+</section>
+<div class="toolbar" hidden>
+  <div role="group" aria-label="Filter the journal">
+    <button data-ui="all" data-filter="all" aria-pressed="true">All entries</button>
+    <button data-ui="essays" data-filter="posts" aria-pressed="false">Essays</button>
+    <button data-ui="notes" data-filter="notes" aria-pressed="false">Notes</button>
+  </div>
+  <label class="search">{% include icon.html name='search' %}<input type="search" aria-label="Search entries" placeholder="Search" data-index="{{ '/assets/js/data/search.json' | relative_url }}"></label>
+</div>
+{% include list.html %}
+<p class="empty" role="status" hidden></p>
+<a class="more archive-link" href="{{ '/archives/' | relative_url }}"><span data-ui="browse">Browse archive</span> {% include icon.html name='arrow' %}</a>

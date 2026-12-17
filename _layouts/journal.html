@@ -1,0 +1,87 @@
+---
+---
+{% assign title = page.title | default: site.title %}
+{% assign description = site.description %}
+{% if page.collection == 'posts' or page.collection == 'notes' %}
+  {% capture description %}{% include summary.html entry=page %}{% endcapture %}
+  {% if page.collection == 'notes' %}
+    {% assign title = page | journal_title %}
+  {% endif %}
+{% endif %}
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% unless site.journal.live %}<meta name="robots" content="noindex">{% endunless %}
+  <title>{{ title | escape_once }} — {% if page.url == '/' %}{{ site.social.name | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
+  <meta name="description" content="{{ description | escape_once }}">
+  {% assign canonical = page.url | absolute_url %}
+  {% assign canonical = page.share_url | default: canonical %}
+  <link rel="canonical" href="{{ canonical | escape }}">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title | escape }}" href="{{ '/feed.xml' | relative_url }}">
+  <meta property="og:url" content="{{ canonical | escape }}">
+  <meta property="og:title" content="{{ title | escape_once }}">
+  <meta property="og:site_name" content="{{ site.title | escape }}">
+  <meta property="og:type" content="{% if page.date and page.collection != 'tabs' %}article{% else %}website{% endif %}">
+  <meta property="og:description" content="{{ description | escape_once }}">
+  {% assign preview = page.image.path | default: page.image | default: page.share_card | default: site.social_preview_image | default: site.avatar %}
+  <meta property="og:image" content="{{ preview | absolute_url | escape }}">
+  {% if page.share_card %}
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="{{ title | escape_once }} — {{ site.title | escape }}">
+    <meta name="twitter:card" content="summary_large_image">
+  {% endif %}
+  <link rel="icon" href="{{ '/assets/img/favicons/favicon.svg' | relative_url }}">
+  <link rel="manifest" href="{{ '/assets/img/favicons/site.webmanifest' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/img/favicons/apple-touch-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/journal/journal.css' | relative_url }}">
+  <script defer src="{{ '/assets/journal/language.js' | relative_url }}"></script>
+  {% if page.collection == 'posts' %}
+    <link rel="stylesheet" href="{{ '/assets/journal/essay.css' | relative_url }}">
+    <script defer src="{{ '/assets/journal/essay.js' | relative_url }}"></script>
+  {% endif %}
+  <link rel="stylesheet" href="{{ '/assets/journal/typography.css' | relative_url }}">
+  <script defer src="{{ '/assets/journal/journal.js' | relative_url }}"></script>
+  {% if site.journal.waline_url and site.journal.waline_url != '' %}
+    {% if page.url == '/' or page.collection == 'posts' or page.collection == 'notes' %}
+      <link rel="stylesheet" href="{{ '/assets/journal/feedback.css' | relative_url }}">
+      <script defer src="{{ '/assets/journal/feedback.js' | relative_url }}" data-server="{{ site.journal.waline_url | escape }}"></script>
+    {% endif %}
+  {% endif %}
+</head>
+<body id="top" lang="en">
+  <header class="masthead wrap">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title | escape }} home">
+      <img src="{{ '/assets/img/favicons/favicon.svg' | relative_url }}" alt="" width="48" height="48">
+      <span>{{ site.title | escape }}</span>
+    </a>
+    <nav aria-label="Main">
+      <a data-ui="journal" href="{{ '/' | relative_url }}" {% if page.url == '/' %}aria-current="page"{% endif %}>Journal</a>
+      <a data-ui="about" href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}aria-current="page"{% endif %}>About</a>
+    </nav>
+    <div class="masthead-tools">
+      <label class="language" hidden>
+        <span aria-hidden="true">EN</span>
+        <select id="language" aria-label="Interface language">
+          <option value="auto">Automatic (browser)</option>
+          <option value="en" lang="en">English</option>
+          <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+        </select>
+      </label>
+      <a href="{{ '/feed.xml' | relative_url }}" rel="alternate" type="application/atom+xml" aria-label="Subscribe via Atom" title="Subscribe via Atom">
+        {% include icon.html name='feed' %}
+      </a>
+      <button id="theme" type="button" aria-label="Switch to dark mode" hidden>
+        {% include icon.html name='moon' %}{% include icon.html name='sun' %}
+      </button>
+    </div>
+  </header>
+  <main class="wrap">{{ content }}</main>
+  <footer class="wrap">
+    <span>{{ site.social.name | escape }}{% unless site.journal.live %} · <span data-ui="preview">Local preview</span>{% endunless %}</span>
+  </footer>
+</body>
+</html>

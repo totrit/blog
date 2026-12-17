@@ -1,5 +1,6 @@
 ---
 title: Arduino Experiment - Percussion Lock
+lang: en
 date: 2025-04-27 20:00:00 +1000
 categories: [Life]
 tags: [circuit, arduino, robotics]

@@ -1,0 +1,38 @@
+.feedback { margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font: 500 14px/1.5 var(--sans); }
+.entry .feedback { grid-column: 2; margin-top: 12px; padding: 0; border: 0; }
+.feedback-bar, .feedback-bar > button, .composer-actions, .replying { display: flex; align-items: center; }
+.feedback-bar { gap: clamp(12px, 3vw, 28px); flex-wrap: wrap; }
+.feedback-bar > button { min-height: 44px; gap: 7px; }
+.feedback-bar .icon { width: 18px; height: 18px; }
+.feedback-bar .count { font: 13px var(--mono); }
+.feedback-bar .count:empty { display: none; }
+.feedback-bar :is([aria-expanded='true'], [aria-pressed='true']), .thread button { color: var(--accent); }
+.like[aria-pressed='true'] .icon { fill: color-mix(in srgb, var(--accent) 18%, transparent); }
+.feedback .share { margin: 0 0 0 auto; padding: 0; border: 0; }
+.feedback .share summary { padding: 0; }
+.feedback .share-actions { width: min(224px, 80vw); left: auto; right: 0; transform: none; }
+.feedback button:disabled { opacity: .6; cursor: wait; }
+.thread { margin-top: 14px; }
+.thread form { padding: 14px 16px 8px; border: 1px solid var(--line); border-radius: 12px; }
+.thread form:focus-within { border-color: var(--accent); }
+.thread textarea, .thread input { font: 16px/1.6 var(--sans); color: var(--ink); }
+.thread textarea { display: block; width: 100%; resize: vertical; padding: 0; background: none; border: 0; }
+.thread input { flex: 1; min-width: 0; }
+.thread :is(input, textarea)::placeholder { color: var(--muted); opacity: 1; }
+.thread :is(input, textarea):focus { outline-offset: 2px; }
+.composer-actions, .replying { justify-content: space-between; gap: 12px; }
+.composer-actions { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 6px; }
+.thread button { min-height: 40px; }
+.thread button:hover { text-decoration: underline; text-underline-offset: 4px; }
+.feedback [role='status']:not(:empty) { margin-top: 12px; }
+.message { margin-top: 20px; padding-top: 8px; border-top: 1px solid var(--line); }
+.message.child { margin: 8px 0 0 24px; padding: 0 0 0 16px; border: 0; border-left: 2px solid var(--line); }
+.message button { margin-left: 16px; font-size: 13px; }
+.message div { white-space: pre-wrap; font: 16px/1.7 var(--sans); color: var(--ink); }
+@media (max-width: 560px) {
+  .entry .feedback { grid-column: 1 / -1; margin-top: 0; }
+}
+@media (max-width: 385px) {
+  .feedback-bar > button { gap: 4px; min-width: 44px; }
+  .feedback-bar > button:has(.count:not(:empty)) [data-ui] { position: absolute; clip-path: inset(50%); }
+}

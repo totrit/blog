@@ -1,0 +1,8 @@
+---
+layout: journal
+---
+<section class="inner">
+  <h1 data-ui="archive">Archive</h1>
+  <p class="archive-browse prose"><a data-ui="categories" href="{{ '/categories/' | relative_url }}">Categories</a> · <a data-ui="tags" href="{{ '/tags/' | relative_url }}">Tags</a></p>
+  {% include list.html archive=true %}
+</section>

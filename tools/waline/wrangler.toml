@@ -1,0 +1,22 @@
+name = "kiwi-hops-waline"
+main = "index.js"
+compatibility_date = "2026-09-30"
+workers_dev = false
+preview_urls = false
+routes = [{ pattern = "comments.kiwihops.com", custom_domain = true }]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "kiwi-hops-waline"
+database_id = "6be348fd-d7df-4f84-8cdd-143d5efd6678"
+migrations_dir = "node_modules/@waline/worker/migrations"
+
+[vars]
+SITE_NAME = "Kiwi Hops"
+SITE_URL = "https://kiwihops.com"
+SERVER_URL = "https://comments.kiwihops.com"
+SECURE_DOMAINS = "kiwihops.com,comments.kiwihops.com"
+COMMENT_AUDIT = "true"
+DISABLE_REGION = "true"
+DISABLE_USERAGENT = "true"
+IPQPS = "60"

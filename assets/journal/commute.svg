@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 154" fill="none" stroke="#292b29" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="3.5" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><path d="M1 0v8m1-5v3" stroke-width=".8"/></pattern>
+    <filter id="ink"><feTurbulence baseFrequency=".43" numOctaves="2" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G"/></filter>
+    <g id="wheel" stroke-width="1.8">
+      <ellipse rx="11" ry="15" fill="#292b29"/>
+      <ellipse cx="-2" rx="7" ry="11" fill="#fcfaf5"/>
+      <ellipse cx="-2" rx="4" ry="7" fill="url(#hatch)"/>
+    </g>
+  </defs>
+  <g filter="url(#ink)">
+    <circle cx="151" cy="46" r="30" stroke="none" fill="#e76c36"/>
+    <path d="M112 30h22m-13 5h19m26 3h27m-32 5h23m-48-22h9" stroke="#fcfaf5" stroke-width="2"/>
+    <path d="M22 57V40h11v19m4-8V30l12-2v24m4-13v-5h9m-21-1v13m4-14v10m-18 3v7m156 11V51h12v22m-5-16v13m9 4V39h5v35m-3-36V27m-30 26 37 1M9 61h28M14 71h13" stroke-width="1.3"/>
+    <path d="M76 18q8 0 13 6 3-7 12-9M97 29q5-1 9 3 3-5 8-5" stroke-width="1.8"/>
+    <path d="M14 125l64 1m-44 4 63-2m-41 6h43m-17 6 93-1m-61 5 29 1m25-11 37 1M5 114l29 1m-23-6 11-1m135 2 53-1m-12 5h-17m-19 15 33-1"/>
+    <g stroke-width="2" fill="#fcfaf5">
+      <path d="M28 108l72 21 79-7-5-20-143-7z" fill="#292b29"/>
+      <use href="#wheel" transform="translate(46 108) scale(.75)"/>
+      <use href="#wheel" transform="translate(166 118) scale(.9)"/>
+      <path d="M26 108l2-48q0-9 9-10l91-13 47 5q10 1 11 14l4 64-69 7z"/>
+      <path d="M27 108l1-48q0-8 9-9l91-14q-10 3-10 16l3 74z" fill="url(#hatch)"/>
+      <path d="M27 108l1-22 92 6 1 35z"/>
+      <path d="M28 93l93 10 67-3v6l-67 4-93-12z" fill="#df6733" stroke="none"/>
+      <path d="M33 61l78-9 1 35-80-5zM126 59l52 2 4 32-54 2z" fill="#fcfaf5"/>
+      <path d="M33 61l78-9v5l-78 8zM126 59l52 2v4l-52-2zM129 92l52-3v4l-52 2z" fill="url(#hatch)"/>
+      <path d="M45 61v21m15-23v24m19-26 1 28m15-30 1 31m57-25 1 32" stroke-width="3"/>
+      <path d="M42 67l-7 10m20-12-7 11m9-7-6 9m24-12-11 14m26-17-7 10m24-12-8 13m48-4-12 15m14-10-9 12m32-19-12 15m13-10-8 11" stroke-width="1.1"/>
+      <path d="M135 47l35 2v7l-35-1z" fill="#292b29"/>
+      <path d="M140 51h8m3 1 12 1" stroke="#fcfaf5" stroke-width="1.5"/>
+      <path d="M189 68l8-3v15h-5V68m-75-1-6 1v11h5V68M30 90l84 7m-52 9 22 4m-18 1 12 2m49-14 57-2m-63 23 69-6v7l-69 7-19-5"/>
+      <path d="M146 109l26-1m-26 4 26-1m-26 4 26-1" stroke-width="1.3"/>
+      <circle cx="135" cy="112" r="4"/><circle cx="182" cy="109" r="3.5"/>
+      <use href="#wheel" x="96" y="121"/>
+      <use href="#wheel" transform="translate(40 109) scale(.64 .75)"/>
+    </g>
+  </g>
+</svg>

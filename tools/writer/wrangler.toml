@@ -1,0 +1,21 @@
+name = "kiwi-hops-writer"
+main = "index.js"
+compatibility_date = "2026-09-30"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = false
+preview_urls = false
+routes = [{ pattern = "admin.kiwihops.com", custom_domain = true }]
+
+[[d1_databases]]
+binding = "WALINE"
+database_name = "kiwi-hops-waline"
+database_id = "6be348fd-d7df-4f84-8cdd-143d5efd6678"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+
+[vars]
+ACCESS_ISSUER = "https://oakdiary.cloudflareaccess.com"
+ACCESS_AUD = "19a9f5cedabd9072f11b057495545b119113d00de0191625070b29c1753ffa6a"

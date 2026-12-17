@@ -1,0 +1,49 @@
+---
+layout: journal
+---
+{% assign essay = false %}
+{% assign language = page.lang | default: site.lang %}
+{% if page.collection == 'posts' %}{% assign essay = true %}{% endif %}
+<article class="reading{% if essay %} essay{% endif %}">
+  {% if essay %}
+    {% assign sketch = site.journal.sketches[page.slug] %}
+    <header class="essay-heading">
+      <div class="meta">{% include meta.html entry=page %}</div>
+      <div class="essay-title">
+        <h1 lang="{{ language }}">{{ page.title | escape }}</h1>
+        <a class="byline" href="{{ '/about/' | relative_url }}"><span data-ui="by">by</span> {{ site.social.name | escape }}</a>
+      </div>
+      {% if sketch %}<img class="sketch" src="{{ sketch | prepend: '/assets/journal/' | relative_url }}" alt="">{% endif %}
+    </header>
+    <details class="contents" hidden>
+      <summary data-ui="contents">In this essay</summary>
+      <ol lang="{{ language }}"></ol>
+    </details>
+  {% else %}
+    <a class="more back" href="{{ '/' | relative_url }}">{% include icon.html name='arrow' %} <span data-ui="journal">Journal</span></a>
+    <div class="meta">{% include meta.html entry=page %}</div>
+  {% endif %}
+  <div lang="{{ language }}" class="prose{% if page.collection == 'notes' %} single-note{% endif %}">{{ content }}</div>
+  {% capture share_menu %}
+  <details class="share">
+    <summary><span data-ui="share">Share</span> {% include icon.html name='arrow' %}</summary>
+    <div class="share-actions">
+      <button type="button" class="copy-link" hidden>{% include icon.html name='link' %}<span data-ui="copy">Copy link</span></button>
+      <button type="button" class="native-share" hidden>{% include icon.html name='send' %}<span data-ui="send">Share…</span></button>
+      {% if page.share_poster %}
+        <a href="{{ page.share_poster | relative_url }}" download="kiwi-hops-{{ page.slug | escape }}.png">{% include icon.html name='download' %}<span data-ui="poster">Save poster</span></a>
+      {% endif %}
+      <label><span data-ui="manual">Copy this link</span><input readonly type="text" value="{{ page.share_url | escape }}"></label>
+      <div role="status"></div>
+    </div>
+  </details>
+  {% endcapture %}
+  {% include feedback.html entry=page share=share_menu %}
+  {% if essay %}
+    <div class="essay-end">
+      <a class="more back" href="{{ '/' | relative_url }}">{% include icon.html name='arrow' %} <span data-ui="journal">Journal</span></a>
+      <img src="{{ '/assets/img/kiwi-hop.svg' | relative_url }}" width="38" height="38" alt="">
+      <a class="more top" href="#top"><span data-ui="top">Back to top</span> {% include icon.html name='arrow' %}</a>
+    </div>
+  {% endif %}
+</article>

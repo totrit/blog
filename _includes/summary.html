@@ -1,0 +1,9 @@
+{%- assign opening = include.entry.content | split: '<p>' | slice: 1 | first | split: '</p>' | first -%}
+{%- assign summary = include.entry.description | default: opening | default: include.entry.content | strip_html | normalize_whitespace -%}
+{%- if include.compact and include.entry.lang contains 'zh' and summary.size > 72 -%}
+  {%- assign summary = summary | truncate: 72, '…' -%}
+  {%- if summary contains '。' -%}
+    {%- assign summary = summary | split: '。' | pop | join: '。' | append: '。' -%}
+  {%- endif -%}
+{%- endif -%}
+{{- summary | truncate: 150 | escape_once -}}

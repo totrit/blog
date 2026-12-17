@@ -1,5 +1,6 @@
 ---
 title: 小马的新西兰·澳洲IT打工记
+lang: zh-Hans
 date: 2025-02-22 23:35:00 +1100
 categories: [Work]
 tags: [nz, au, work, it, job, culture]

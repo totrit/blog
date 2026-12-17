@@ -1,0 +1,31 @@
+{% if site.journal.waline_url and site.journal.waline_url != '' and include.entry.comments != false %}
+  {% assign thread_id = include.entry.url | url_encode | prepend: 'thread-' %}
+  <div class="feedback" {% if include.share %}id="feedback"{% endif %} data-path="{{ include.entry.url | relative_url | escape }}">
+    <div class="feedback-bar">
+      <button type="button" class="like" aria-pressed="false" hidden>
+        {% include icon.html name='thumb' %}<span data-ui="like">Like</span><span class="count"></span>
+      </button>
+      <button type="button" class="discuss" aria-expanded="false" aria-controls="{{ thread_id }}" hidden>
+        {% include icon.html name='note' %}<span data-ui="comment">Comment</span><span class="count"></span>
+      </button>
+      {{ include.share }}
+    </div>
+    <div class="like-status" role="status"></div>
+    <div id="{{ thread_id }}" class="thread" hidden>
+      <form>
+        <div class="replying" hidden><span></span><button type="button" data-ui="cancel">Cancel</button></div>
+        <textarea name="message" rows="3" maxlength="2000" required dir="auto"></textarea>
+        <div class="composer-actions">
+          <input name="nick" autocomplete="nickname" maxlength="40" dir="auto">
+          <button type="submit" data-ui="postComment">Post comment</button>
+        </div>
+      </form>
+      <div class="post-status" role="status"></div>
+      <div class="messages"></div>
+      <div class="load-status" role="status"></div>
+      <button class="load-more" type="button" hidden></button>
+    </div>
+  </div>
+{% else %}
+  {{ include.share }}
+{% endif %}

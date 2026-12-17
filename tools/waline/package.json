@@ -1,0 +1,15 @@
+{
+  "name": "kiwi-hops-waline",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "migrate": "wrangler d1 migrations apply DB --remote",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@waline/worker": "0.2.0"
+  },
+  "devDependencies": {
+    "wrangler": "4.175.0"
+  }
+}

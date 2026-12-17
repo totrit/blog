@@ -1,0 +1,6 @@
+{% assign kind = 'essay' %}
+{% if include.entry.collection == 'notes' %}{% assign kind = 'note' %}{% endif %}
+<span class="kind">{% include icon.html name=kind %}<span data-ui="{{ kind }}">{{ kind | capitalize }}</span></span>
+<time datetime="{{ include.entry.date | date_to_xmlschema }}">
+  <span class="date">{{ include.entry.date | date: '%b %-d, %Y' }}</span>{% if kind == 'note' and include.date_only != true %} <span class="clock">{{ include.entry.date | date: '%H:%M' }}</span>{% endif %}
+</time>

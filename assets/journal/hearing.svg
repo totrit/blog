@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 154" fill="none" stroke="#292b29" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="grain" width="3.3" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(18)">
+      <path d="M1 0v9m1-4v3" stroke-width=".9"/>
+    </pattern>
+    <filter id="ink" x="-5%" y="-10%" width="110%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency=".5" numOctaves="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.8" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <g id="rim" stroke-width="1.7">
+      <path d="M-25 0v9c1 7 49 8 50 0V0" fill="url(#grain)"/>
+      <ellipse rx="25" ry="6" fill="#fcfaf5"/>
+      <path d="M-24 5q15 8 46 2m-43-1 1 4m3-3 1 4m3-3 1 4" stroke-width="1"/>
+    </g>
+  </defs>
+  <g filter="url(#ink)">
+    <path stroke="#dc6133" stroke-width="2.6" d="M27 52l14 10M18 70l17 3M18 88l16-5m7-42 8 13"/>
+    <path d="M12 136l105-3m-90 7 64 1 46-2m-36 5 18-1m-55 3h23m35-10 51-1m-19 4h40m-34-8 48-2"/>
+    <g stroke-width="1.9">
+      <path d="M21 122v8c0 14 107 13 107-1v-8" fill="url(#grain)"/>
+      <ellipse cx="74.5" cy="121" rx="53.5" ry="11" fill="#fcfaf5"/>
+      <path d="M29 115v6c1 11 92 10 92-1v-6" fill="url(#grain)"/>
+      <ellipse cx="75" cy="114" rx="46" ry="9" fill="#fcfaf5"/>
+      <ellipse cx="75" cy="114" rx="41" ry="6" stroke-width=".9"/>
+      <path d="M40 115l14-1m38 2 14-1m-58 1 35 1M29 132q32 9 85 1" stroke-width="1"/>
+    </g>
+    <g transform="translate(82 56) rotate(34)" stroke-width="1.8">
+      <path d="M16-6h26c25 1 62-6 78-4 11 2 11 17 0 19-18 3-58-5-78-3H16z" fill="#fcfaf5"/>
+      <path d="M32 3c38-1 85 7 93-6 1 12-3 14-27 11L43 5H32z" fill="url(#grain)"/>
+      <path d="M52-3q48-5 66-4M64 1l43-2m15-7q-8 8-2 15m-9-16q-7 7-2 17m-3-17q-5 9 0 17" stroke-width="1.2"/>
+      <path d="M19-23v46a19 4 0 0 1-38 0v-46z" fill="#fcfaf5"/>
+      <path d="M-19-22h15v48l-15-3zM12-23l6 2v44l-6 3z" fill="url(#grain)" stroke="none"/>
+      <path d="M-12-22v43m3-40v40m8-36v29m8-32v38M17-24v46" stroke-width="1"/>
+      <use href="#rim" y="21"/>
+      <path d="M-23 32v6q22 10 46 0v-6q-22 7-46 0" fill="url(#grain)"/>
+      <path d="M-22 36q18 8 44 1M-20 16q16 7 40 0M-20-16q18 7 40 0"/>
+      <use href="#rim" y="-34"/>
+      <path d="M-23-39v6c0 7 46 7 46 0v-6z" fill="url(#grain)"/>
+      <ellipse cy="-39" rx="23" ry="6" fill="#fcfaf5"/>
+      <ellipse cy="-39" rx="19" ry="4" stroke-width="1"/>
+      <path d="M19-8q8-4 14-1v18q-8 3-14-2z" fill="url(#grain)"/>
+      <path d="M25-9v17m11-16v16m4-15V7" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>

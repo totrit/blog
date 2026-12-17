@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fcfaf5">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1d2223">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Admin · Kiwi Hops</title>
+  <link rel="icon" href="/brand/favicon.svg">
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+  <link rel="manifest" href="/writer.webmanifest">
+  <link rel="stylesheet" href="/writer.css">
+  <script type="module" src="/writer.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="/brand/favicon.svg" width="48" height="48" alt="">
+      <div><strong>Kiwi Hops</strong><span id="mode">Admin</span></div>
+    </div>
+    <nav class="row">
+      <a href="#write" data-label="write" aria-current="page">Write</a>
+      <a href="#comments" data-label="comments">Comments</a>
+    </nav>
+    <a id="logout" href="/cdn-cgi/access/logout" data-label="logout" hidden>Sign out</a>
+  </header>
+  <main>
+    <section id="editor">
+      <form>
+        <fieldset>
+          <div class="row section-heading">
+            <h1><label for="note" data-label="title">New note</label></h1>
+            <button type="button" id="clear" data-label="discard" hidden>Discard</button>
+          </div>
+          <div class="sheet">
+            <textarea id="note" dir="auto" maxlength="10000" rows="6" placeholder="What’s on your mind?" required></textarea>
+            <div id="attachment" hidden>
+              <img id="photo" alt="">
+              <button type="button" id="remove" data-label="remove">Remove</button>
+              <input id="alt" maxlength="200" type="text" dir="auto" placeholder="Describe the photo (optional)">
+            </div>
+            <div class="row tools">
+              <input id="file" type="file" accept="image/*" hidden>
+              <button id="attach" type="button">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m5 19 5-5 2 2 5-6 4 5"/></svg>
+                <span data-label="add">Photo</span>
+              </button>
+              <select id="language" aria-label="Note language">
+                <option value="auto">Auto</option>
+                <option value="en">English</option>
+                <option value="zh-Hans">简体中文</option>
+              </select>
+              <button id="publish" type="submit" disabled>
+                <span data-label="publish">Publish</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </fieldset>
+      </form>
+      <div role="status"><span id="status"></span> <a id="result" hidden data-label="link">Note link</a></div>
+      <p id="privacy" data-label="privacy">Drafts stay on this device. Published notes are public.</p>
+    </section>
+    <section id="moderation" hidden>
+      <div class="row section-heading">
+        <h1 data-label="comments">Comments</h1>
+        <button id="refresh" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10a8 8 0 1 0-.8 6M20 4v6h-6"/></svg>
+          <span data-label="refresh">Refresh</span>
+        </button>
+      </div>
+      <fieldset id="filter" aria-label="Comment status">
+        <label><input type="radio" name="status" value="waiting" checked><span data-label="waiting">Pending</span></label>
+        <label><input type="radio" name="status" value="approved"><span data-label="approved">Approved</span></label>
+        <label><input type="radio" name="status" value="spam"><span data-label="spam">Spam</span></label>
+      </fieldset>
+      <p id="notice" role="status"></p>
+      <div id="empty" class="sheet" role="status" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4a2 2 0 0 1-1-2V6a2 2 0 0 1 2-2Z"/><path d="M8 9h8m-8 4h5"/></svg>
+        <p></p>
+      </div>
+      <div id="queue"></div>
+      <button id="more" type="button" data-label="more" hidden>Load more</button>
+    </section>
+  </main>
+</body>
+</html>

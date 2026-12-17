@@ -1,0 +1,36 @@
+{% if include.entries %}
+  {% assign entries = include.entries %}
+{% else %}
+  {% assign entries = site.posts | concat: site.notes %}
+{% endif %}
+{% assign entries = entries | sort: 'date' | reverse %}
+{% for entry in entries %}
+  {% assign link = entry.url | relative_url %}
+  {% assign language = entry.lang | default: site.lang %}
+  {% if include.archive %}
+    {% assign year = entry.date | date: '%Y' %}
+    {% if year != previous_year %}<h2>{{ year }}</h2>{% endif %}
+    {% assign previous_year = year %}
+    <a class="archive-row" href="{{ link }}">
+      {% include meta.html entry=entry %}
+      <span lang="{{ language }}">{% if entry.collection == 'notes' %}{{ entry.content | markdownify | strip_html | normalize_whitespace | truncate: 90 | escape_once }}{% else %}{{ entry.title | escape }}{% endif %}</span>
+    </a>
+  {% else %}
+    <article class="entry" data-kind="{{ entry.collection }}">
+      <div class="meta">{% include meta.html entry=entry date_only=true %}</div>
+      {% if entry.collection == 'notes' %}
+        <div class="thought" lang="{{ language }}">{{ entry.content }}</div>
+        <a class="permalink" href="{{ link }}" aria-label="Open note from {{ entry.date | date: '%b %-d, %Y at %H:%M' }}">{% include icon.html name='link' %}</a>
+        {% include feedback.html entry=entry %}
+      {% else %}
+        <div class="summary">
+          <h2 lang="{{ language }}"><a href="{{ link }}">{{ entry.title | escape }}</a></h2>
+          <p lang="{{ language }}">{% include summary.html entry=entry compact=true %}</p>
+          <a class="more" href="{{ link }}"><span data-ui="read">Read essay</span> {% include icon.html name='arrow' %}</a>
+        </div>
+        {% assign sketch = site.journal.sketches[entry.slug] %}
+        {% if sketch %}<img class="sketch" src="{{ sketch | prepend: '/assets/journal/' | relative_url }}" alt="">{% endif %}
+      {% endif %}
+    </article>
+  {% endif %}
+{% endfor %}

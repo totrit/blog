@@ -1,0 +1,15 @@
+<svg class="icon {{ include.name }}" aria-hidden="true" viewBox="0 0 24 24">
+  <path d="{% case include.name %}
+    {% when 'feed' %}M4 4a16 16 0 0 1 16 16M4 10a10 10 0 0 1 10 10M7 18.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 1 1 3 0Z
+    {% when 'moon' %}M21 13A9 9 0 0 1 11 3 9 9 0 1 0 21 13Z
+    {% when 'sun' %}M17 12a5 5 0 1 0-10 0 5 5 0 1 0 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5
+    {% when 'search' %}M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6
+    {% when 'essay' %}M3 21 15 9M7 17v-5l8-8a4 4 0 0 1 6 5l-4 4h-4l2 2-3 3H6
+    {% when 'note' %}M21 11a9 8.5 0 0 1-9 8.5q-2 0-4-1L3 21l1.4-5.3A9 8.5 0 1 1 21 11ZM8 11h.2m3.7 0h.2m3.7 0h.2
+    {% when 'thumb' %}M3 10h4v11H3zM7 11c3-2 5-5 5-9 3 0 4 2 3 7h4a2 2 0 0 1 2 2.5l-1.6 7A3 3 0 0 1 16.5 21H12l-5-1
+    {% when 'arrow' %}M3 12h17m-6-6 6 6-6 6
+    {% when 'send' %}M12 15V3m-5 5 5-5 5 5M5 11H3v10h18V11h-2
+    {% when 'download' %}M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5
+    {% when 'link' %}M9 14a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2m4 5a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2
+  {% endcase %}"/>
+</svg>

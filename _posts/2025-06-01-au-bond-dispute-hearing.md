@@ -1,5 +1,6 @@
 ---
 title: 半辈子本分做人，不料刚到澳大利亚一年竟上法庭！
+lang: zh-Hans
 date: 2025-06-01 17:16:00 +1000
 categories: [Life]
 tags: [au, life, rent, bond, law, hearing, culture]

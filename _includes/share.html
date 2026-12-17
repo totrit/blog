@@ -1,0 +1,82 @@
+{% assign language = page.lang | default: site.lang %}
+{% assign locale = language | downcase | split: '-' | first %}
+<!doctype html>
+<html lang="{{ language | escape }}">
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<style>
+  {{ styles }}
+  body { height: 100vh; overflow: hidden; justify-content: space-between; }
+  header, .credit { display: flex; align-items: center; justify-content: space-between; }
+  .signature { display: flex; align-items: center; gap: 16px; padding: 0; font: 52px var(--serif); letter-spacing: -.055em; }
+  .signature img { width: 82px; }
+  .stamp { font: 24px/1.65 var(--mono); color: var(--muted); }
+  .stamp b { display: block; color: var(--accent); font: 600 23px var(--sans); letter-spacing: .1em; text-transform: uppercase; }
+  .headline { text-wrap: balance; overflow-wrap: anywhere; font: 500 78px/1.16 var(--serif); letter-spacing: -.035em; }
+  .headline:lang(zh) { letter-spacing: .015em; line-height: 1.4; }
+  .credit { font: italic 31px var(--serif); color: var(--muted); }
+  .credit:lang(zh) { font-style: normal; }
+  .credit span { font: 25px var(--mono); color: var(--accent); }
+  .card { align-items: center; text-align: center; padding: 52px 0 62px; }
+  .card section { width: 586px; }
+  .card .stamp, .card .art { position: absolute; top: 50%; transform: translateY(-50%); }
+  .card .stamp { left: 54px; width: 200px; }
+  .card .stamp::before { content: ''; display: block; margin: 0 auto 22px; width: 54px; border-top: 4px solid var(--orange); }
+  .card .art { width: 265px; right: 22px; }
+  .poster { padding: 64px 86px 48px; }
+  .poster header { border-bottom: 2px solid var(--line); padding-bottom: 42px; }
+  .poster .stamp { text-align: right; }
+  .poster .signature { font-size: 63px; }
+  .poster .signature img { width: 104px; }
+  .poster .credit { border-top: 2px solid var(--line); padding-top: 24px; font-size: 38px; }
+  .poster .credit span { display: block; margin-top: 14px; font-size: 29px; }
+  .scan { display: flex; align-items: center; gap: 22px; font: 26px var(--sans); }
+  .scan img { width: 184px; height: 184px; }
+  .poster .headline { font-size: 88px; }
+  .poster p { margin-top: 32px; color: var(--text); font: 40px/1.5 var(--serif); overflow-wrap: anywhere; }
+  .poster p:lang(zh) { font: 34px/1.7 var(--sans); }
+  .poster .art { width: 100%; height: 320px; object-fit: contain; flex: none; }
+</style>
+{% assign words = site.title | split: ' ' %}
+{% assign note = false %}
+{% if page.collection == 'notes' %}{% assign note = true %}{% endif %}
+{% if locale == 'zh' %}
+  {% capture kind %}{% if note %}短记{% else %}随笔{% endif %}{% endcapture %}
+  {% assign date_format = '%Y年%-m月%-d日' %}
+  {% assign byline = '作者：' %}
+  {% assign scan = '扫码阅读' %}
+{% else %}
+  {% capture kind %}{% if note %}Note{% else %}Essay{% endif %}{% endcapture %}
+  {% assign date_format = '%-d %b %Y' %}
+  {% assign byline = 'by ' %}
+  {% assign scan = 'Scan to read' %}
+{% endif %}
+{% capture stamp %}<div class="stamp"><b>{{ kind }}</b>{{ page.date | date: date_format }}</div>{% endcapture %}
+<body class="{{ format }}">
+  <header>
+    <div class="signature intro" lang="en"><img src="{{ logo }}">{{ words | pop | join: ' ' | escape }} <em>{{ words | last | escape }}</em></div>
+    {% if format == 'poster' %}{{ stamp }}{% endif %}
+  </header>
+  {% if format == 'card' %}{{ stamp }}{% endif %}
+  <section>
+    <div class="headline">{% if note and format == 'poster' %}{{ page.content | journal_text | truncate: 220, '…' | escape }}{% else %}{{ page | journal_title | truncate: 90, '…' | escape_once }}{% endif %}</div>
+    {% if format == 'poster' and note == false %}
+      <p>{% include summary.html entry=page compact=true %}</p>
+    {% endif %}
+  </section>
+  <img class="art" src="{% if format == 'card' and sketch %}{{ sketch }}{% else %}{{ harbour }}{% endif %}">
+  <div class="credit">
+    <div>{{ byline }}{{ site.social.name | escape }}{% if format == 'poster' %}<span>{{ domain | escape }}</span>{% endif %}</div>
+    {% if format == 'poster' %}
+      <div class="scan">{{ scan }}<img src="{{ qr }}" alt=""></div>
+    {% endif %}
+  </div>
+  <script>
+    const section = document.querySelector('section');
+    const headline = document.querySelector('.headline');
+    const limit = document.body.classList.contains('poster') ? 490 : 310;
+    let size = parseFloat(getComputedStyle(headline).fontSize);
+    while (section.offsetHeight > limit && size > 28) headline.style.fontSize = `${size -= 2}px`;
+  </script>
+</body>
+</html>

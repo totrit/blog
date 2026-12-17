@@ -2,8 +2,10 @@
 
 source "https://rubygems.org"
 
-gem "jekyll-theme-chirpy", "~> 7.2"
+gem "jekyll", "~> 4.4"
+gem "jekyll-archives", "~> 2.3"
 gem "jekyll-sitemap", "~> 1.4.0"
+gem "rqrcode", "~> 3.0", require: false
 
 gem "html-proofer", "~> 5.0", group: :test
 

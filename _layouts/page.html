@@ -1,0 +1,18 @@
+---
+layout: journal
+---
+<section class="reading">
+  {% if page.url == '/about/' %}
+    <h1 data-ui="greeting">Hi, I’m {{ site.social.name | escape }}.</h1>
+  {% else %}
+    <h1>{{ page.title | escape }}</h1>
+  {% endif %}
+  <div class="prose">
+    {% if page.chinese_bio %}
+      <div data-locale="en" lang="en">{{ content }}</div>
+      <div data-locale="zh-Hans" lang="zh-Hans" hidden>{{ page.chinese_bio | markdownify }}</div>
+    {% else %}
+      {{ content }}
+    {% endif %}
+  </div>
+</section>

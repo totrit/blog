@@ -1,0 +1,10 @@
+<section class="reading">
+  <h1 data-ui="{{ page.layout }}">{{ page.title | escape }}</h1>
+  {% assign topics = include.topics | sort %}
+  <ul class="topics">
+    {% for topic in topics %}
+      {% assign slug = topic[0] | slugify %}
+      <li><a href="{{ page.url | append: slug | append: '/' | relative_url }}">{{ topic[0] | escape }} <span>{{ topic[1].size }}</span></a></li>
+    {% endfor %}
+  </ul>
+</section>
