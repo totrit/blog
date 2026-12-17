@@ -102,7 +102,6 @@
 .essay-end .back { margin: 0; }
 .essay-end .top { justify-self: end; }
 .essay-end .top .icon { transform: rotate(-90deg); }
-.dark .essay-end img { filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; }
 
 @media (max-width: 960px) {
   .reading.essay { display: block; max-width: 690px; }
@@ -129,5 +128,5 @@
   .essay-end .more { gap: 4px; font-size: 13px; }
 }
 @media (max-width: 300px) {
-  .essay-end img { width: 26px; }
+  .essay-end img { width: 26px; height: auto; }
 }
