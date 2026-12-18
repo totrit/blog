@@ -41,12 +41,14 @@
     prepareFigures();
     const contents = document.querySelector('.essay .contents');
     if (contents && !contents.hidden) return;
-    headings = [...document.querySelectorAll('.essay .prose > h2[id]')];
+    const prose = document.querySelector('.essay .prose:not([hidden])');
+    headings = [...prose.querySelectorAll(':scope > h2[id]')];
     links = [];
     active = null;
     if (!contents || headings.length < 2) return;
 
     const list = contents.querySelector('ol');
+    list.lang = prose.lang;
     links = headings.map(heading => {
       const item = document.createElement('li');
       const link = document.createElement('a');
@@ -67,5 +69,12 @@
   });
   window.addEventListener('scroll', markSection, { passive: true });
   window.addEventListener('hashchange', prepareEssay);
+  document.addEventListener('journal-language', () => {
+    const contents = document.querySelector('.essay .contents');
+    if (!contents) return;
+    contents.hidden = true;
+    contents.querySelector('ol').replaceChildren();
+    prepareEssay();
+  });
   prepareEssay();
 })();

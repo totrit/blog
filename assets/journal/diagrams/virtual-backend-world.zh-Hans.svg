@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect class="frame" x="1" y="1" width="638" height="262" rx="10" fill="none" stroke="#dcd9cf"/>
+  <text class="title" x="18" y="25" text-anchor="start" font-size="12" fill="#6c6b62">真实环境</text>
+  <rect class="box" x="20" y="128" width="92" height="38" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="66" y="152" text-anchor="middle" font-size="14" fill="#232927">应用</text>
+  <rect class="box" x="148" y="128" width="112" height="38" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="204" y="152" text-anchor="middle" font-size="14" fill="#232927">API 网关</text>
+  <path class="edge" d="M112 147 146 147" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M146 147L138 150.5L138 143.5z" fill="#6c6b62"/>
+  <rect class="box" x="318" y="44" width="160" height="32" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="398" y="65" text-anchor="middle" font-size="14" fill="#232927">登录</text>
+  <path class="edge" d="M260 147 288 147 288 60 316 60" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M316 60L308 63.5L308 56.5z" fill="#6c6b62"/>
+  <rect class="box" x="318" y="86" width="160" height="32" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="398" y="107" text-anchor="middle" font-size="14" fill="#232927">商品目录</text>
+  <path class="edge" d="M260 147 288 147 288 102 316 102" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M316 102L308 105.5L308 98.5z" fill="#6c6b62"/>
+  <rect class="box" x="318" y="128" width="160" height="32" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="398" y="149" text-anchor="middle" font-size="14" fill="#232927">购物车与定价</text>
+  <path class="edge" d="M260 147 288 147 288 144 316 144" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M316 144L308 147.5L308 140.5z" fill="#6c6b62"/>
+  <rect class="box" x="318" y="170" width="160" height="32" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="398" y="191" text-anchor="middle" font-size="14" fill="#232927">订单</text>
+  <path class="edge" d="M260 147 288 147 288 186 316 186" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M316 186L308 189.5L308 182.5z" fill="#6c6b62"/>
+  <rect class="box faint" x="318" y="212" width="160" height="32" rx="6" fill="#fcfaf5" stroke="#6c6b62" stroke-dasharray="4 4"/>
+  <text x="398" y="233" text-anchor="middle" font-size="14" fill="#232927">……还有几百个</text>
+  <path class="edge" d="M260 147 288 147 288 228 316 228" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M316 228L308 231.5L308 224.5z" fill="#6c6b62"/>
+  <path class="box" d="M526 119v52a46 7 0 0 0 92 0v-52a46 7 0 0 0 -92 0z" fill="#fcfaf5" stroke="#6c6b62"/>
+  <path class="edge" d="M526 119a46 7 0 0 0 92 0" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <text x="572" y="153" text-anchor="middle" font-size="14" fill="#232927">数据库</text>
+  <path class="edge" d="M478 144 502 144 502 140 524 140" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M524 140L516 143.5L516 136.5z" fill="#6c6b62"/>
+  <path class="edge" d="M478 186 502 186 502 156 524 156" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M524 156L516 159.5L516 152.5z" fill="#6c6b62"/>
+  <rect class="frame" x="1" y="279" width="638" height="120" rx="10" fill="none" stroke="#dcd9cf"/>
+  <text class="title" x="18" y="303" text-anchor="start" font-size="12" fill="#6c6b62">测试运行</text>
+  <rect class="box" x="20" y="316" width="92" height="58" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="66" y="341" text-anchor="middle" font-size="14" fill="#232927">应用</text>
+  <text class="small" x="66" y="359" text-anchor="middle" font-size="12.5" fill="#494b48">代码无需改动</text>
+  <rect class="box accent" x="148" y="316" width="470" height="58" rx="6" fill="#fcfaf5" stroke="#e56838"/>
+  <text x="383" y="341" text-anchor="middle" font-size="14" fill="#232927">虚拟后端</text>
+  <text class="small" x="383" y="359" text-anchor="middle" font-size="12.5" fill="#494b48">一个小进程</text>
+  <path class="edge" d="M112 345 146 345" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M146 345L138 348.5L138 341.5z" fill="#6c6b62"/>
+</svg>

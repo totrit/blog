@@ -3,6 +3,7 @@ layout: journal
 ---
 {% assign essay = false %}
 {% assign language = page.lang | default: site.lang %}
+{% assign translation = page.translation %}
 {% if page.collection == 'posts' %}{% assign essay = true %}{% endif %}
 <article class="reading{% if essay %} essay{% endif %}">
   {% if essay %}
@@ -10,7 +11,8 @@ layout: journal
     <header class="essay-heading">
       <div class="meta">{% include meta.html entry=page %}</div>
       <div class="essay-title">
-        <h1 lang="{{ language }}">{{ page.title | escape }}</h1>
+        <h1 lang="{{ language }}"{% if translation %} data-locale="{{ language }}"{% endif %}>{{ page.title | escape }}</h1>
+        {% if translation %}<h1 lang="{{ translation.lang }}" data-locale="{{ translation.lang }}" hidden>{{ translation.title | escape }}</h1>{% endif %}
         <a class="byline" href="{{ '/about/' | relative_url }}"><span data-ui="by">by</span> {{ site.social.name | escape }}</a>
       </div>
       {% if sketch %}<img class="sketch" src="{{ sketch | prepend: '/assets/journal/' | relative_url }}" alt="">{% endif %}
@@ -23,7 +25,8 @@ layout: journal
     <a class="more back" href="{{ '/' | relative_url }}">{% include icon.html name='arrow' %} <span data-ui="journal">Journal</span></a>
     <div class="meta">{% include meta.html entry=page %}</div>
   {% endif %}
-  <div lang="{{ language }}" class="prose{% if page.collection == 'notes' %} single-note{% endif %}">{{ content }}</div>
+  <div lang="{{ language }}"{% if translation %} data-locale="{{ language }}"{% endif %} class="prose{% if page.collection == 'notes' %} single-note{% endif %}">{{ content }}</div>
+  {% if translation %}<div lang="{{ translation.lang }}" data-locale="{{ translation.lang }}" class="prose" hidden>{{ translation.content }}</div>{% endif %}
   {% capture share_menu %}
   <details class="share">
     <summary><span data-ui="share">Share</span> {% include icon.html name='arrow' %}</summary>

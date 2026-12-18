@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 462" width="640" height="462" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <path class="life" d="M80 40V460" fill="none" stroke="#dcd9cf" stroke-width="1.3"/>
+  <rect class="box" x="10" y="2" width="140" height="36" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="80" y="25" text-anchor="middle" font-size="14" fill="#232927">Test</text>
+  <path class="life" d="M300 40V460" fill="none" stroke="#dcd9cf" stroke-width="1.3"/>
+  <rect class="box" x="230" y="2" width="140" height="36" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="300" y="25" text-anchor="middle" font-size="14" fill="#232927">App</text>
+  <path class="life" d="M520 40V460" fill="none" stroke="#dcd9cf" stroke-width="1.3"/>
+  <rect class="box accent" x="450" y="2" width="140" height="36" rx="6" fill="#fcfaf5" stroke="#e56838"/>
+  <text x="520" y="25" text-anchor="middle" font-size="14" fill="#232927">Virtual backend</text>
+  <path class="edge" d="M80 76 518 76" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M518 76L510 79.5L510 72.5z" fill="#6c6b62"/>
+  <text class="small label" x="300" y="68" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">reset to starting data</text>
+  <path class="edge" d="M80 114 298 114" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M298 114L290 117.5L290 110.5z" fill="#6c6b62"/>
+  <text class="small label" x="190" y="106" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">sign in as “alice”</text>
+  <path class="edge" d="M300 152 518 152" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M518 152L510 155.5L510 148.5z" fill="#6c6b62"/>
+  <text class="small label" x="410" y="144" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">GET /orders</text>
+  <path class="edge reply" d="M520 190 302 190" fill="none" stroke="#6c6b62" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <path class="head" d="M302 190L310 186.5L310 193.5z" fill="#6c6b62"/>
+  <text class="small label" x="410" y="182" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">1 order</text>
+  <path class="edge" d="M80 228 298 228" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M298 228L290 231.5L290 224.5z" fill="#6c6b62"/>
+  <text class="small label" x="190" y="220" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">add 2 items, check out</text>
+  <path class="edge" d="M300 266 518 266" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M518 266L510 269.5L510 262.5z" fill="#6c6b62"/>
+  <text class="small label" x="410" y="258" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">POST /checkout</text>
+  <rect class="note" x="400" y="290" width="236" height="46" rx="4" fill="#fbeee6" stroke="#e56838"/>
+  <text class="small" x="518" y="308" text-anchor="middle" font-size="12.5" fill="#494b48">checkout rule creates order-1002,</text>
+  <text class="small" x="518" y="326" text-anchor="middle" font-size="12.5" fill="#494b48">reduces stock, empties the cart</text>
+  <path class="edge" d="M300 366 518 366" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M518 366L510 369.5L510 362.5z" fill="#6c6b62"/>
+  <text class="small label" x="410" y="358" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">GET /orders</text>
+  <path class="edge reply" d="M520 404 302 404" fill="none" stroke="#6c6b62" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <path class="head" d="M302 404L310 400.5L310 407.5z" fill="#6c6b62"/>
+  <text class="small label" x="410" y="396" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">2 orders, newest first</text>
+  <path class="edge" d="M80 442 298 442" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M298 442L290 445.5L290 438.5z" fill="#6c6b62"/>
+  <text class="small label" x="190" y="434" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">check the total is 87.00</text>
+</svg>

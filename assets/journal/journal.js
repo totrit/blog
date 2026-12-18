@@ -72,12 +72,11 @@ if (toolbar) {
   const search = toolbar.querySelector('input');
   const empty = document.querySelector('.empty');
   const entries = [...document.querySelectorAll('.entry')].map(element => {
-    const summary = element.querySelector('.summary p');
-    const opening = summary?.textContent || '';
-    const title = element.querySelector('h2, .thought').textContent;
+    const summaries = [...element.querySelectorAll('.summary p')].map(summary => ({ summary, opening: summary.textContent }));
+    const text = [...element.querySelectorAll('h2, .thought, .summary p')].map(item => item.textContent).join(' ');
     return {
-      element, summary, opening, url: element.querySelector('h2 a, .permalink').getAttribute('href'),
-      preview: `${title} ${opening}`.toLowerCase(), content: '', metadata: ''
+      element, summaries, url: element.querySelector('h2 a, .permalink').getAttribute('href'),
+      preview: text.toLowerCase(), content: '', metadata: ''
     };
   });
   let filter = 'all';
@@ -113,12 +112,14 @@ if (toolbar) {
   function update() {
     const query = search.value.trim().toLowerCase();
     if (query) loadIndex();
-    for (const { element, preview, summary, opening, content, metadata } of entries) {
+    for (const { element, preview, summaries, content, metadata } of entries) {
       const match = preview.includes(query);
       const position = match ? -1 : content.toLowerCase().indexOf(query);
       element.hidden = (filter !== 'all' && element.dataset.kind !== filter) ||
         (!match && position < 0 && !metadata.includes(query));
-      if (summary) summary.textContent = position < 0 ? opening : excerpt(content, position, query.length);
+      for (const { summary, opening } of summaries) {
+        summary.textContent = position < 0 ? opening : excerpt(content, position, query.length);
+      }
     }
     empty.hidden = entries.some(({ element }) => !element.hidden);
     if (filter === 'notes' && !query) empty.textContent = journalUI.text('No notes yet.', '还没有短记。');

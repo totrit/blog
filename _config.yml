@@ -17,6 +17,7 @@ journal:
     arduino-experiment-percussion-lock: board.svg
     humanity-with-ai: robot.svg
     nz-au-work-experience: commute.svg
+    virtual-backend: backend.svg
 
 collections:
   notes:
@@ -25,6 +26,8 @@ collections:
   tabs:
     output: true
     permalink: /:title/
+  translations:
+    output: false
 
 defaults:
   - scope:

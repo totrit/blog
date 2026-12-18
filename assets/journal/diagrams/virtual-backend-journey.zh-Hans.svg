@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 198" width="640" height="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect class="box" x="150" y="2" width="340" height="58" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="320" y="27" text-anchor="middle" font-size="14" fill="#232927">一个流程</text>
+  <text class="small" x="320" y="45" text-anchor="middle" font-size="12.5" fill="#494b48">浏览 → 购物车 → 结账 → 订单历史</text>
+  <rect class="box" x="2" y="120" width="304" height="76" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="154" y="154" text-anchor="middle" font-size="14" fill="#232927">针对真实测试环境</text>
+  <text class="small" x="154" y="172" text-anchor="middle" font-size="12.5" fill="#494b48">每晚运行，检查能到达各个界面</text>
+  <rect class="box accent" x="334" y="120" width="304" height="76" rx="6" fill="#fcfaf5" stroke="#e56838"/>
+  <text x="486" y="145" text-anchor="middle" font-size="14" fill="#232927">针对虚拟后端</text>
+  <text class="small" x="486" y="163" text-anchor="middle" font-size="12.5" fill="#494b48">每次应用改动都运行，</text>
+  <text class="small" x="486" y="181" text-anchor="middle" font-size="12.5" fill="#494b48">还检查精确的金额和数量</text>
+  <path class="edge" d="M320 60 320 88 154 88 154 118" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M154 118L150.5 110L157.5 110z" fill="#6c6b62"/>
+  <path class="edge" d="M320 88 486 88 486 118" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M486 118L482.5 110L489.5 110z" fill="#6c6b62"/>
+</svg>

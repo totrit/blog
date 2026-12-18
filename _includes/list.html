@@ -7,13 +7,15 @@
 {% for entry in entries %}
   {% assign link = entry.url | relative_url %}
   {% assign language = entry.lang | default: site.lang %}
+  {% assign translation = entry.translation %}
   {% if include.archive %}
     {% assign year = entry.date | date: '%Y' %}
     {% if year != previous_year %}<h2>{{ year }}</h2>{% endif %}
     {% assign previous_year = year %}
     <a class="archive-row" href="{{ link }}">
       {% include meta.html entry=entry %}
-      <span lang="{{ language }}">{% if entry.collection == 'notes' %}{{ entry.content | markdownify | strip_html | normalize_whitespace | truncate: 90 | escape_once }}{% else %}{{ entry.title | escape }}{% endif %}</span>
+      <span lang="{{ language }}"{% if translation %} data-locale="{{ language }}"{% endif %}>{% if entry.collection == 'notes' %}{{ entry.content | markdownify | strip_html | normalize_whitespace | truncate: 90 | escape_once }}{% else %}{{ entry.title | escape }}{% endif %}</span>
+      {% if translation %}<span lang="{{ translation.lang }}" data-locale="{{ translation.lang }}" hidden>{{ translation.title | escape }}</span>{% endif %}
     </a>
   {% else %}
     <article class="entry" data-kind="{{ entry.collection }}">
@@ -24,8 +26,10 @@
         {% include feedback.html entry=entry %}
       {% else %}
         <div class="summary">
-          <h2 lang="{{ language }}"><a href="{{ link }}">{{ entry.title | escape }}</a></h2>
-          <p lang="{{ language }}">{% include summary.html entry=entry compact=true %}</p>
+          <h2 lang="{{ language }}"{% if translation %} data-locale="{{ language }}"{% endif %}><a href="{{ link }}">{{ entry.title | escape }}</a></h2>
+          {% if translation %}<h2 lang="{{ translation.lang }}" data-locale="{{ translation.lang }}" hidden><a href="{{ link }}">{{ translation.title | escape }}</a></h2>{% endif %}
+          <p lang="{{ language }}"{% if translation %} data-locale="{{ language }}"{% endif %}>{% include summary.html entry=entry compact=true %}</p>
+          {% if translation %}<p lang="{{ translation.lang }}" data-locale="{{ translation.lang }}" hidden>{% include summary.html entry=translation compact=true %}</p>{% endif %}
           <a class="more" href="{{ link }}"><span data-ui="read">Read essay</span> {% include icon.html name='arrow' %}</a>
         </div>
         {% assign sketch = site.journal.sketches[entry.slug] %}

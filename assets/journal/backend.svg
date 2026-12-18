@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 154" fill="none" stroke="#252b2d" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="hatch" width="3" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><path d="M1 0v7"/></pattern>
+    <filter id="ink"><feTurbulence baseFrequency=".42" numOctaves="2" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="1.4" xChannelSelector="R" yChannelSelector="G"/></filter>
+  </defs>
+  <g filter="url(#ink)" stroke-width="1.7">
+    <path d="M14 138l62-1m10 5 52-1m12-4 56 1m-148 8 40-1m70-2 34 1" stroke-width="1"/>
+    <g stroke-width="1.2" stroke-dasharray="3 4">
+      <path d="M122 14h58v118h-58z"/>
+      <path d="M128 26h46m-46 14h46m-46 14h46m-46 14h46m-46 14h46"/>
+      <path d="M168 21v2m0 12v2m0 12v2m0 12v2m0 12v2"/>
+    </g>
+    <path d="M36 37h45l4 4v96l-4 4H36z" fill="url(#hatch)"/>
+    <path d="M30 32h44q6 0 6 6v91q0 6-6 6H30q-6 0-6-6V38q0-6 6-6z" fill="#fcfaf5"/>
+    <path d="M31 43h42v76H31z"/>
+    <path d="M47 37h10m-7 89h4" stroke-width="2.4"/>
+    <path d="M37 58l4 0 5 16h17l4-11H43" stroke="#dc6133" stroke-width="2.2"/>
+    <circle cx="49" cy="79" r="2" stroke="#dc6133" stroke-width="2"/>
+    <circle cx="61" cy="79" r="2" stroke="#dc6133" stroke-width="2"/>
+    <path d="M37 92h30m-30 8h22m-22 8h26" stroke-width="1.3"/>
+    <path d="M80 112c16 0 14 20 32 16 9-2 12-10 22-9" stroke-width="2.2"/>
+    <path d="M134 113h6v12h-6z" fill="url(#hatch)"/>
+    <path d="M146 101h50l4 4v31l-4 3h-50z" fill="url(#hatch)"/>
+    <path d="M140 96h52q3 0 3 3v30q0 3-3 3h-52q-3 0-3-3V99q0-3 3-3z" fill="#fcfaf5"/>
+    <path d="M145 104h24m-24 6h24m-24 6h24m-24 6h24" stroke-width="1.3"/>
+    <circle cx="184" cy="108" r="4" fill="#eb793e" stroke="#c95526"/>
+    <path d="M179 122h10" stroke-width="2.4"/>
+    <path d="M192 99l5-6m-1 13 8-2m-14-13 1-7" stroke="#dc6133" stroke-width="2.2"/>
+  </g>
+</svg>

@@ -93,6 +93,21 @@ h1 { font: 500 clamp(54px, 7vw, 88px)/1.12 var(--serif); letter-spacing: -.055em
 .thought > * + * { margin-top: .85em; }
 .prose :is(img, video, iframe), .thought img { max-width: 100%; height: auto; }
 .prose :is(pre, table), .thought pre { display: block; overflow-x: auto; }
+.prose table { margin: 2em 0; border-collapse: collapse; font: 15px/1.6 var(--sans); letter-spacing: normal; }
+.prose :is(th, td) { padding: .7em 1em .7em 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.prose th { color: var(--ink); font-weight: 600; border-bottom-color: var(--muted); }
+.prose .diagram { margin: 2em 0; overflow-x: auto; }
+.diagram svg { display: block; width: 100%; min-width: 520px; height: auto; font-family: var(--sans); letter-spacing: normal; }
+.diagram text { fill: var(--ink); }
+.diagram .small { fill: var(--text); }
+.diagram .title { fill: var(--muted); }
+.diagram .label { stroke: var(--paper); }
+.diagram :is(.box, .note) { fill: var(--paper); stroke: var(--muted); }
+.diagram .accent, .diagram .note { stroke: var(--orange); }
+.diagram .note { fill: color-mix(in srgb, var(--orange) 12%, var(--paper)); }
+.diagram .edge { stroke: var(--muted); }
+.diagram :is(.frame, .life) { stroke: var(--line); }
+.diagram .head { fill: var(--muted); }
 .prose :is(ul, ol, blockquote) { font-size: 1.1rem; line-height: 1.85; padding-left: 1.4em; }
 .prose blockquote { margin: 1em 0; border-left: 3px solid var(--orange); }
 .prose a, .thought a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }

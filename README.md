@@ -8,6 +8,8 @@
 
 Kiwi Hops is a standalone Jekyll site. Write [essays](_posts/) and [notes](_notes/) in Markdown. Change the design in [layouts](_layouts/), [shared components](_includes/) and [journal assets](assets/journal/) without editing the writing.
 
+To offer an essay in both languages, add `_translations/<essay-slug>.md` with its own `title` and `lang`. Both versions share one URL, comments and likes; readers see the one matching their browser or language choice. Diagrams are SVGs in [diagrams](assets/journal/diagrams/), referenced as an image on its own line; the build inlines them so they follow the site's fonts and theme.
+
 The [Pages workflow](.github/workflows/pages-deploy.yml) adds [production settings](_config.production.yml) and publishes site changes pushed to `main` after the build and link checks pass. See [deployment boundaries](docs/architecture.md#deployment-boundaries).
 
 ## Local preview

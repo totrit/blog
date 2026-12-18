@@ -77,12 +77,12 @@ const journalUI = (() => {
     feed.title = feed.ariaLabel = text('Subscribe via Atom', '订阅 Atom 源');
     document.querySelector('#theme').ariaLabel = themeLabel(document.documentElement.classList.contains('dark'));
     translate();
-    const heading = document.querySelector('main h1[data-ui]');
+    const heading = document.querySelector('main h1[data-ui], main h1[data-locale]:not([hidden])');
     if (heading) {
       const title = document.querySelector('title');
       title.dataset.original ??= title.textContent;
       const label = heading.dataset.ui === 'greeting' ? chinese.about : heading.textContent;
-      title.textContent = text(title.dataset.original, `${label} — Kiwi Hops`);
+      title.textContent = heading.dataset.locale ? `${label} — Kiwi Hops` : text(title.dataset.original, `${label} — Kiwi Hops`);
     }
     document.dispatchEvent(new Event('journal-language'));
   }
