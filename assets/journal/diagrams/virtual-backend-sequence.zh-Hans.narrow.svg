@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 462" width="360" height="462" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <path class="life" d="M60 40V460" fill="none" stroke="#dcd9cf" stroke-width="1.3"/>
+  <rect class="box" x="4" y="2" width="112" height="36" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="60" y="25" text-anchor="middle" font-size="14" fill="#232927">测试</text>
+  <path class="life" d="M182 40V460" fill="none" stroke="#dcd9cf" stroke-width="1.3"/>
+  <rect class="box" x="126" y="2" width="112" height="36" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="182" y="25" text-anchor="middle" font-size="14" fill="#232927">应用</text>
+  <path class="life" d="M302 40V460" fill="none" stroke="#dcd9cf" stroke-width="1.3"/>
+  <rect class="box accent" x="246" y="2" width="112" height="36" rx="6" fill="#fcfaf5" stroke="#e56838"/>
+  <text x="302" y="25" text-anchor="middle" font-size="14" fill="#232927">虚拟后端</text>
+  <path class="edge" d="M60 76 300 76" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M300 76L292 79.5L292 72.5z" fill="#6c6b62"/>
+  <text class="small label" x="181" y="68" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">重置为初始数据</text>
+  <path class="edge" d="M60 114 180 114" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M180 114L172 117.5L172 110.5z" fill="#6c6b62"/>
+  <text class="small label" x="121" y="106" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">以 “alice” 身份登录</text>
+  <path class="edge" d="M182 152 300 152" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M300 152L292 155.5L292 148.5z" fill="#6c6b62"/>
+  <text class="small label" x="242" y="144" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">GET /orders</text>
+  <path class="edge reply" d="M302 190 184 190" fill="none" stroke="#6c6b62" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <path class="head" d="M184 190L192 186.5L192 193.5z" fill="#6c6b62"/>
+  <text class="small label" x="242" y="182" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">1 笔订单</text>
+  <path class="edge" d="M60 228 180 228" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M180 228L172 231.5L172 224.5z" fill="#6c6b62"/>
+  <text class="small label" x="121" y="220" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">加入 2 件商品，结账</text>
+  <path class="edge" d="M182 266 300 266" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M300 266L292 269.5L292 262.5z" fill="#6c6b62"/>
+  <text class="small label" x="242" y="258" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">POST /checkout</text>
+  <rect class="note" x="128" y="290" width="230" height="46" rx="4" fill="#fbeee6" stroke="#e56838"/>
+  <text class="small" x="243" y="308" text-anchor="middle" font-size="12.5" fill="#494b48">结账规则创建 order-1002，</text>
+  <text class="small" x="243" y="326" text-anchor="middle" font-size="12.5" fill="#494b48">减少库存，清空购物车</text>
+  <path class="edge" d="M182 366 300 366" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M300 366L292 369.5L292 362.5z" fill="#6c6b62"/>
+  <text class="small label" x="242" y="358" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">GET /orders</text>
+  <path class="edge reply" d="M302 404 184 404" fill="none" stroke="#6c6b62" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <path class="head" d="M184 404L192 400.5L192 407.5z" fill="#6c6b62"/>
+  <text class="small label" x="242" y="396" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">2 笔订单，最新的在前</text>
+  <path class="edge" d="M60 442 180 442" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M180 442L172 445.5L172 438.5z" fill="#6c6b62"/>
+  <text class="small label" x="121" y="434" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">检查总价是 87.00</text>
+</svg>

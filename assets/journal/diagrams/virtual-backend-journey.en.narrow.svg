@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 274" width="360" height="274" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect class="box" x="2" y="2" width="356" height="58" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="180" y="27" text-anchor="middle" font-size="14" fill="#232927">One journey</text>
+  <text class="small" x="180" y="45" text-anchor="middle" font-size="12.5" fill="#494b48">browse → cart → checkout → order history</text>
+  <rect class="box" x="44" y="92" width="314" height="76" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="201" y="126" text-anchor="middle" font-size="14" fill="#232927">Against the real test environment</text>
+  <text class="small" x="201" y="144" text-anchor="middle" font-size="12.5" fill="#494b48">Nightly. Checks the screens are reached.</text>
+  <rect class="box accent" x="44" y="196" width="314" height="76" rx="6" fill="#fcfaf5" stroke="#e56838"/>
+  <text x="201" y="221" text-anchor="middle" font-size="14" fill="#232927">Against the virtual backend</text>
+  <text class="small" x="201" y="239" text-anchor="middle" font-size="12.5" fill="#494b48">On every app change. Also checks</text>
+  <text class="small" x="201" y="257" text-anchor="middle" font-size="12.5" fill="#494b48">exact totals and counts.</text>
+  <path class="edge" d="M22 60V234" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="edge" d="M22 130 42 130" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M42 130L34 133.5L34 126.5z" fill="#6c6b62"/>
+  <path class="edge" d="M22 234 42 234" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M42 234L34 237.5L34 230.5z" fill="#6c6b62"/>
+</svg>

@@ -1,5 +1,7 @@
 :root {
   color-scheme: light;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   --paper: #fcfaf5;
   --ink: #232927;
   --text: #494b48;
@@ -93,11 +95,17 @@ h1 { font: 500 clamp(54px, 7vw, 88px)/1.12 var(--serif); letter-spacing: -.055em
 .thought > * + * { margin-top: .85em; }
 .prose :is(img, video, iframe), .thought img { max-width: 100%; height: auto; }
 .prose :is(pre, table), .thought pre { display: block; overflow-x: auto; }
-.prose table { margin: 2em 0; border-collapse: collapse; font: 15px/1.6 var(--sans); letter-spacing: normal; }
+.prose table { margin: 2em 0; border-collapse: collapse; font: 15px/1.6 var(--sans); letter-spacing: normal; overflow-wrap: normal; }
 .prose :is(th, td) { padding: .7em 1em .7em 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
 .prose th { color: var(--ink); font-weight: 600; border-bottom-color: var(--muted); }
+.prose td code { white-space: nowrap; }
 .prose .diagram { margin: 2em 0; overflow-x: auto; }
-.diagram svg { display: block; width: 100%; min-width: 520px; height: auto; font-family: var(--sans); letter-spacing: normal; }
+.diagram svg { display: block; width: 100%; height: auto; font-family: var(--sans); letter-spacing: normal; }
+.diagram svg.narrow { display: none; max-width: 440px; margin: auto; }
+@media (max-width: 560px) {
+  .diagram:has(svg.narrow) svg.wide { display: none; }
+  .diagram svg.narrow { display: block; }
+}
 .diagram text { fill: var(--ink); }
 .diagram .small { fill: var(--text); }
 .diagram .title { fill: var(--muted); }

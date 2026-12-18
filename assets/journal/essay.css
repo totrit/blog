@@ -97,6 +97,7 @@
 .essay .prose :is(pre, code) { font-family: var(--mono); font-size: .85em; background: color-mix(in srgb, var(--ink) 5%, var(--paper)); }
 .essay .prose pre { padding: 1em; line-height: 1.6; }
 .essay .prose pre code { font: inherit; background: none; }
+.essay .prose pre .line { display: block; }
 .essay .prose a:hover { text-decoration-thickness: 2px; }
 .essay-end { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; margin-top: 48px; }
 .essay-end .back { margin: 0; }
@@ -125,6 +126,8 @@
   .essay .prose { font-size: 19px; }
   .essay .prose:lang(zh) { font-size: 17px; line-height: 1.95; }
   .essay .prose h2 { font-size: 1.35em; }
+  .essay .prose pre { font-size: 12.5px; line-height: 1.55; letter-spacing: normal; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .essay .prose pre .line { padding-left: calc((var(--indent) + 2) * 1ch); text-indent: calc((var(--indent) + 2) * -1ch); }
   .essay-end .more { gap: 4px; font-size: 13px; }
 }
 @media (max-width: 300px) {
