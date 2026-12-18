@@ -42,6 +42,10 @@ jobs:
           ruby-version: 3.3
           bundler-cache: true
 
+      # Share cards and posters are rendered by Chrome; without CJK fonts Chinese text draws as boxes.
+      - name: Install Chinese fonts
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends fonts-noto-cjk
+
       - name: Build site
         run: bundle exec jekyll b --config _config.yml,_config.production.yml -d "_site${{ steps.pages.outputs.base_path }}"
         env:
