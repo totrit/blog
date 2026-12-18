@@ -41,7 +41,7 @@
 {% assign note = false %}
 {% if page.collection == 'notes' %}{% assign note = true %}{% endif %}
 {% if locale == 'zh' %}
-  {% capture kind %}{% if note %}短记{% else %}随笔{% endif %}{% endcapture %}
+  {% capture kind %}{% if note %}短记{% else %}文章{% endif %}{% endcapture %}
   {% assign date_format = '%Y年%-m月%-d日' %}
   {% assign byline = '作者：' %}
   {% assign scan = '扫码阅读' %}

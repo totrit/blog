@@ -3,7 +3,7 @@ const journalUI = (() => {
     journal: '日志', about: '关于', archive: '归档', browse: '浏览归档',
     categories: '分类', tags: '标签', preview: '本地预览',
     tagline: '关于技术与日常生活的观察。', by: '作者：',
-    all: '全部', essays: '长文', notes: '短记', essay: '长文', note: '短记',
+    all: '全部', essays: '文章', notes: '短记', essay: '文章', note: '短记',
     read: '阅读全文', contents: '文章目录', top: '回到顶部',
     share: '分享', copy: '复制链接', send: '分享…', poster: '保存海报', manual: '请手动复制链接',
     like: '点赞', comment: '评论', postComment: '发表评论', reply: '回复', cancel: '取消',
@@ -87,10 +87,13 @@ const journalUI = (() => {
     document.dispatchEvent(new Event('journal-language'));
   }
 
+  // A shared ?lang= link shows that language for this visit without changing the saved choice.
+  const requested = new URLSearchParams(location.search).get('lang');
   try {
     const saved = localStorage.getItem('journal-language');
     if (saved === 'en' || saved === 'zh-Hans') picker.value = saved;
   } catch {}
+  if (requested === 'en' || requested === 'zh-Hans') picker.value = requested;
   picker.addEventListener('change', () => {
     try {
       if (picker.value === 'auto') localStorage.removeItem('journal-language');

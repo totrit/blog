@@ -20,7 +20,16 @@ if (share) {
   const manual = share.querySelector('label');
   const input = manual.querySelector('input');
   const status = share.querySelector('[role="status"]');
-  const data = { title: document.querySelector('meta[property="og:title"]').content, url: input.value };
+  const original = { title: document.querySelector('meta[property="og:title"]').content, url: input.value };
+  const data = {};
+
+  // Share the version on screen: a translation gets its own title and a ?lang= link.
+  function describe() {
+    const translated = input.dataset.translationLang === document.body.lang;
+    data.title = document.querySelector('main h1[data-locale]:not([hidden])')?.textContent ?? original.title;
+    data.url = input.value = translated ? input.dataset.translationUrl : original.url;
+  }
+  describe();
 
   function selectLink() {
     manual.hidden = false;
@@ -48,7 +57,7 @@ if (share) {
       if (error.name !== 'AbortError') selectLink();
     }
   });
-  share.querySelector('a')?.addEventListener('click', () => { share.open = false; });
+  share.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { share.open = false; }));
   share.addEventListener('toggle', () => {
     if (share.open) return;
     manual.hidden = true;
@@ -63,7 +72,10 @@ if (share) {
   document.addEventListener('click', event => {
     if (!share.contains(event.target)) share.open = false;
   });
-  document.addEventListener('journal-language', () => { share.open = false; });
+  document.addEventListener('journal-language', () => {
+    share.open = false;
+    describe();
+  });
 }
 
 const toolbar = document.querySelector('.toolbar');

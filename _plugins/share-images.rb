@@ -48,16 +48,19 @@ module JournalShareImages
     true
   end
 
-  def self.generate(entry, browser)
+  # A translation gets its own poster, in its language and linking to its version of the page.
+  def self.generate(entry, browser, translation = nil)
     require 'rqrcode'
 
     site = entry.site
-    url = entry.data.fetch('share_url')
+    page = translation ? entry.to_liquid.to_h.merge(translation.slice('title', 'lang', 'description', 'content')) : entry.to_liquid
+    store = translation || entry.data
+    url = store.fetch('share_url')
     qr = RQRCode::QRCode.new(url, level: :m)
     sketch = site.config['journal']['sketches']&.[](entry.data['slug']) if entry.collection.label == 'posts'
     template = Liquid::Template.parse(File.read(site.in_source_dir('_includes/share.html')))
     values = {
-      'page' => entry.to_liquid, 'site' => site.config,
+      'page' => page, 'site' => site.config,
       'domain' => URI(url).host,
       'qr' => svg_data(qr.as_svg(module_size: 5, offset: 20, use_path: true, fill: 'fff', color: '232927')),
       'styles' => File.read(site.in_source_dir('assets/journal/journal.css')),
@@ -67,7 +70,7 @@ module JournalShareImages
     }
     cache = site.in_cache_dir('kiwi-hops')
     SIZES.each do |kind, size|
-      next if kind == 'card' && entry.data['image']
+      next if kind == 'card' && (entry.data['image'] || translation)
 
       html = template.render!(values.merge('format' => kind), registers: { site: site })
       digest = Digest::SHA256.hexdigest([entry.url, *size, html].join("\0"))
@@ -79,7 +82,7 @@ module JournalShareImages
       end
 
       site.static_files << Jekyll::StaticFile.new(site, cache, DIRECTORY, name)
-      entry.data["share_#{kind}"] = "/#{DIRECTORY}/#{name}"
+      store["share_#{kind}"] = "/#{DIRECTORY}/#{name}"
     end
   end
 end
@@ -88,9 +91,12 @@ Jekyll::Hooks.register :documents, :post_convert do |entry|
   next unless %w[posts notes].include?(entry.collection.label) && entry.write?
 
   entry.data['share_url'] = JournalShareImages.public_url(entry)
+  translation = entry.data['translation']
+  translation['share_url'] = "#{entry.data['share_url']}?lang=#{translation['lang']}" if translation
   browser = JournalShareImages.browser
   if File.executable?(browser.to_s)
     JournalShareImages.generate(entry, browser)
+    JournalShareImages.generate(entry, browser, translation) if translation
   else
     Jekyll.logger.warn 'Kiwi Hops:', "Chrome not found; skipping artwork for #{entry.url}"
   end

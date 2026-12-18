@@ -34,9 +34,12 @@ layout: journal
       <button type="button" class="copy-link" hidden>{% include icon.html name='link' %}<span data-ui="copy">Copy link</span></button>
       <button type="button" class="native-share" hidden>{% include icon.html name='send' %}<span data-ui="send">Share…</span></button>
       {% if page.share_poster %}
-        <a href="{{ page.share_poster | relative_url }}" download="kiwi-hops-{{ page.slug | escape }}.png">{% include icon.html name='download' %}<span data-ui="poster">Save poster</span></a>
+        <a href="{{ page.share_poster | relative_url }}" download="kiwi-hops-{{ page.slug | escape }}.png"{% if translation.share_poster %} data-locale="{{ language }}"{% endif %}>{% include icon.html name='download' %}<span data-ui="poster">Save poster</span></a>
       {% endif %}
-      <label><span data-ui="manual">Copy this link</span><input readonly type="text" value="{{ page.share_url | escape }}"></label>
+      {% if translation.share_poster %}
+        <a href="{{ translation.share_poster | relative_url }}" download="kiwi-hops-{{ page.slug | escape }}-{{ translation.lang | escape }}.png" data-locale="{{ translation.lang }}" hidden>{% include icon.html name='download' %}<span data-ui="poster">Save poster</span></a>
+      {% endif %}
+      <label><span data-ui="manual">Copy this link</span><input readonly type="text" value="{{ page.share_url | escape }}"{% if translation %} data-translation-lang="{{ translation.lang }}" data-translation-url="{{ translation.share_url | escape }}"{% endif %}></label>
       <div role="status"></div>
     </div>
   </details>
