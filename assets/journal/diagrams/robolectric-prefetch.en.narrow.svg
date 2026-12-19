@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 432" width="440" height="432" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect class="frame" x="1" y="1" width="438" height="262" rx="10" fill="none" stroke="#dcd9cf"/>
+  <text class="title" x="14" y="25" text-anchor="start" font-size="12" fill="#6c6b62">Before: every test JVM writes and reads the jar</text>
+  <rect class="box" x="12" y="48" width="108" height="34" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="66" y="70" text-anchor="middle" font-size="14" fill="#232927">Test JVM 1</text>
+  <rect class="box" x="12" y="98" width="108" height="34" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="66" y="120" text-anchor="middle" font-size="14" fill="#232927">Test JVM 2</text>
+  <rect class="box" x="12" y="148" width="108" height="34" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="66" y="170" text-anchor="middle" font-size="14" fill="#232927">Test JVM 3</text>
+  <rect class="box accent" x="270" y="86" width="158" height="46" rx="6" fill="#fcfaf5" stroke="#e56838"/>
+  <text x="349" y="106" text-anchor="middle" font-size="14" fill="#232927">android-all jar</text>
+  <text class="small" x="349" y="123" text-anchor="middle" font-size="12.5" fill="#494b48">in the shared ~/.m2</text>
+  <path class="edge" d="M122 65 210 65 210 100 268 100" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M268 100L260 103.5L260 96.5z" fill="#6c6b62"/>
+  <path class="head" d="M122 65L130 61.5L130 68.5z" fill="#6c6b62"/>
+  <text class="small label" x="165" y="57" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">write, read</text>
+  <path class="edge" d="M122 115 268 115" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M268 115L260 118.5L260 111.5z" fill="#6c6b62"/>
+  <path class="head" d="M122 115L130 111.5L130 118.5z" fill="#6c6b62"/>
+  <text class="small label" x="165" y="107" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">write, read</text>
+  <path class="edge" d="M122 165 210 165 210 126 268 126" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M268 126L260 129.5L260 122.5z" fill="#6c6b62"/>
+  <path class="head" d="M122 165L130 161.5L130 168.5z" fill="#6c6b62"/>
+  <text class="small label" x="165" y="157" text-anchor="middle" font-size="12.5" fill="#494b48" paint-order="stroke" stroke="#fcfaf5" stroke-width="6" stroke-linejoin="round">write, read</text>
+  <rect class="note" x="12" y="198" width="416" height="50" rx="4" fill="#fbeee6" stroke="#e56838"/>
+  <text class="small" x="220" y="218" text-anchor="middle" font-size="12.5" fill="#494b48">Any JVM can read the jar while another is still writing it:</text>
+  <text class="small" x="220" y="236" text-anchor="middle" font-size="12.5" fill="#494b48">half a jar, then NoClassDefFoundError</text>
+  <rect class="frame" x="1" y="278" width="438" height="152" rx="10" fill="none" stroke="#dcd9cf"/>
+  <text class="title" x="14" y="302" text-anchor="start" font-size="12" fill="#6c6b62">After: one download, before any test starts</text>
+  <rect class="box" x="12" y="346" width="108" height="36" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="66" y="369" text-anchor="middle" font-size="14" fill="#232927">Prefetch step</text>
+  <path class="edge" d="M120 364 176 364" fill="none" stroke="#6c6b62" stroke-width="1.3"/>
+  <path class="head" d="M176 364L168 367.5L168 360.5z" fill="#6c6b62"/>
+  <rect class="box accent" x="178" y="341" width="136" height="46" rx="6" fill="#fcfaf5" stroke="#e56838"/>
+  <text x="246" y="361" text-anchor="middle" font-size="14" fill="#232927">android-all jar</text>
+  <text class="small" x="246" y="378" text-anchor="middle" font-size="12.5" fill="#494b48">complete, checked</text>
+  <rect class="box" x="344" y="312" width="86" height="28" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="387" y="331" text-anchor="middle" font-size="13" fill="#232927">Test JVM 1</text>
+  <rect class="box" x="344" y="350" width="86" height="28" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="387" y="369" text-anchor="middle" font-size="13" fill="#232927">Test JVM 2</text>
+  <rect class="box" x="344" y="388" width="86" height="28" rx="6" fill="#fcfaf5" stroke="#6c6b62"/>
+  <text x="387" y="407" text-anchor="middle" font-size="13" fill="#232927">Test JVM 3</text>
+  <path class="edge reply" d="M314 364 342 364" fill="none" stroke="#6c6b62" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <path class="head" d="M342 364L334 367.5L334 360.5z" fill="#6c6b62"/>
+  <path class="edge reply" d="M326 364 326 326 342 326" fill="none" stroke="#6c6b62" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <path class="head" d="M342 326L334 329.5L334 322.5z" fill="#6c6b62"/>
+  <path class="edge reply" d="M326 364 326 402 342 402" fill="none" stroke="#6c6b62" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <path class="head" d="M342 402L334 405.5L334 398.5z" fill="#6c6b62"/>
+</svg>
