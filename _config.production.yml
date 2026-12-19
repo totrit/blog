@@ -1,3 +1,4 @@
 journal:
   live: true
+  cloudflare_analytics_token: "5db0e4f87208426ca53c48cb706abdd4"
   waline_url: https://comments.kiwihops.com

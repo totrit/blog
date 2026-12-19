@@ -83,5 +83,8 @@
   <footer class="wrap">
     <span>{{ site.social.name | escape }}{% unless site.journal.live %} · <span data-ui="preview">Local preview</span>{% endunless %}</span>
   </footer>
+  {% if jekyll.environment == 'production' and site.journal.cloudflare_analytics_token %}
+    <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":{{ site.journal.cloudflare_analytics_token | jsonify }}}'></script>
+  {% endif %}
 </body>
 </html>

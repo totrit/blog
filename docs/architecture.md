@@ -4,6 +4,7 @@
 
 | I want to… | Where to go |
 | --- | --- |
+| See visits and page views per article | Cloudflare → Web Analytics → `kiwihops.com` → Paths. Both languages share one path. |
 | Write or moderate with one Google login | [Kiwi Hops Admin](https://admin.kiwihops.com/) → Write or Comments (publishing needs [GitHub setup](#private-editor-setup)) |
 | Moderate if Google sign-in is unavailable or manage Waline itself | [Waline management](https://comments.kiwihops.com/ui/) → separate fallback administrator account |
 | Find raw comments, likes or accounts | [Cloudflare dashboard](https://dash.cloudflare.com/) → Storage & databases → D1 → `kiwi-hops-waline` → Console or Studio |
@@ -20,7 +21,15 @@ Readers → comments.kiwihops.com/api/* → Waline Worker → DB → D1: kiwi-ho
 Fallback admin → comments.kiwihops.com/ui/ ────┘
 ```
 
-Cloudflare handles DNS. Pages serves static files, not a database or a comment server. The [layouts](../_layouts/), [includes](../_includes/) and [styles and scripts](../assets/journal/) are separate from the Markdown. The [feedback client](../assets/journal/feedback.js) calls Waline directly. A new comment does not trigger a site build; a new post does not redeploy the Worker.
+Cloudflare proxies `kiwihops.com` to GitHub Pages using Full (strict) TLS. Pages serves static files, not a database or a comment server. The [layouts](../_layouts/), [includes](../_includes/) and [styles and scripts](../assets/journal/) are separate from the Markdown. The [feedback client](../assets/journal/feedback.js) calls Waline directly. A new comment does not trigger a site build; a new post does not redeploy the Worker.
+
+## Public blog cache
+
+The Cloudflare cache rule applies only to public pages and assets on `kiwihops.com`. It respects GitHub’s cache headers (normally 10 minutes). The admin and comments subdomains are outside the rule. To roll back the proxy, switch only the apex CNAME pointing to `totrit.github.io` to DNS only.
+
+After a successful Pages deployment, the [workflow](../.github/workflows/pages-deploy.yml) purges only the `kiwihops.com` hostname, not browser caches or other hosts. In the GitHub `github-pages` environment, set the variable `CLOUDFLARE_ZONE_ID` to the zone ID and the secret `CLOUDFLARE_CACHE_PURGE_TOKEN` to a Cloudflare API token with only **Zone → Cache Purge → Purge** for `kiwihops.com`. Never use the global API key. If either setting is missing, the workflow warns and lets cached pages expire normally.
+
+The [journal layout](../_layouts/journal.html) loads Cloudflare Web Analytics only in production using the public beacon token in the [live overlay](../_config.production.yml). This works without Cloudflare proxying. Keep automatic injection off while the manual snippet is installed to avoid double counting.
 
 ## Post a note from your phone
 

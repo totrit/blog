@@ -72,3 +72,20 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Purge the public blog cache
+        shell: bash
+        env:
+          ZONE_ID: ${{ vars.CLOUDFLARE_ZONE_ID }}
+          PURGE_TOKEN: ${{ secrets.CLOUDFLARE_CACHE_PURGE_TOKEN }}
+        run: |
+          if [[ -z "$ZONE_ID" || -z "$PURGE_TOKEN" ]]; then
+            echo '::warning::Cloudflare purge not configured. Cached pages will expire normally.'
+            exit 0
+          fi
+          curl --fail-with-body --silent --show-error --retry 2 --max-time 20 \
+            --header "Authorization: Bearer $PURGE_TOKEN" \
+            --header 'Content-Type: application/json' \
+            --data '{"hosts":["kiwihops.com"]}' \
+            "https://api.cloudflare.com/client/v4/zones/$ZONE_ID/purge_cache" \
+            | jq -e '.success == true'
