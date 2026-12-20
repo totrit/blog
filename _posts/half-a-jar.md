@@ -126,4 +126,4 @@ Then we ran the job 100 times again. Before the fix, about 10 runs failed with t
 - **Turn on logs and count.** "This line should appear once" is an easy thing to check.
 - **Remove the cause.** We didn't try to make downloads during tests safe. We stopped downloading during tests.
 
-This was one of several reasons why our unit tests failed. We'll cover the others in another post.
+This was one of several reasons why our unit tests failed. Another one stopped the CI machine itself: see [Too busy to answer](/posts/too-busy-to-answer/).
