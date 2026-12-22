@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 535" width="340" height="535" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="0" y="0" width="340" height="535" rx="0" fill="var(--paper,#fcfaf5)" stroke="none"/>
+  <text x="170" y="30" text-anchor="middle" font-size="20" font-weight="700" style="fill:var(--ink,#232927)">工作被取代，转行还来得及吗？</text>
+  <path d="M10 76H330M170 94V525" fill="none" stroke="var(--line,#dcd9cf)"/>
+  <text x="86" y="105" text-anchor="middle" font-size="18" font-weight="700" style="fill:var(--ink,#232927)">过去</text>
+  <g transform="translate(50 119) scale(1)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.2">
+    <path d="M6 21L36 26 66 21V57L36 62 6 57Z" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <path d="M10 15Q24 13 36 20Q48 13 62 15V51Q47 50 36 57Q24 50 10 51ZM36 20V57" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M16 24L29 27M16 31L29 34M16 38L25 40M43 27L56 24M43 34L56 31M43 41L52 39" fill="none" stroke="var(--text,#494b48)" stroke-width="1.7"/>
+    <path d="M36 10V4M27 11L24 6M45 11L48 6" fill="none" stroke="var(--orange,#e56838)" stroke-width="2.5"/>
+  </g>
+  <text x="86" y="204" text-anchor="middle" font-size="15" font-weight="400" style="fill:var(--text,#494b48)">你学会一门新手艺。</text>
+  <g transform="translate(86 237) rotate(90)" stroke="var(--orange,#e56838)" stroke-width="2.4" fill="none">
+    <path d="M0 0H19m-7 -6 7 6-7 6"/>
+  </g>
+  <g transform="translate(50 263) scale(1)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.2">
+    <path d="M6 59V50Q6 37 24 37Q41 37 41 50V59Z" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <path d="M15 22Q15 12 24 12Q35 12 35 23V28Q35 35 26 35Q15 35 15 22Z" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M14 26Q9 17 16 12Q26 5 36 15Q34 21 23 20L20 26Z" fill="var(--ink,#232927)" stroke="var(--ink,#232927)"/>
+    <path d="M20 59H56L62 36H30L25 55H15M3 60H69" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <circle cx="44" cy="47" r="2.6" fill="var(--ink,#232927)" stroke="none"/>
+    <path d="M46 19L52 25 64 11" fill="none" stroke="var(--orange,#e56838)" stroke-width="4"/>
+  </g>
+  <text x="86" y="348" text-anchor="middle" font-size="15" font-weight="400" style="fill:var(--text,#494b48)">你靠它谋生。</text>
+  <g transform="translate(86 381) rotate(90)" stroke="var(--orange,#e56838)" stroke-width="2.4" fill="none">
+    <path d="M0 0H19m-7 -6 7 6-7 6"/>
+  </g>
+  <g transform="translate(50 407) scale(1)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.2">
+    <path d="M6 60H64M11 60V53L17 48H34L41 53V60Z" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M18 48L10 26 35 10 53 24 48 32 34 23 23 30 32 48Z" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <circle cx="17" cy="27" r="7" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <circle cx="17" cy="27" r="2.3" fill="var(--ink,#232927)" stroke="none"/>
+    <circle cx="35" cy="17" r="7" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <circle cx="35" cy="17" r="2.3" fill="var(--ink,#232927)" stroke="none"/>
+    <circle cx="51" cy="28" r="7" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <circle cx="51" cy="28" r="2.3" fill="var(--ink,#232927)" stroke="none"/>
+    <path d="M51 35V40M46 51L42 44 46 40H56L60 44 56 51M21 55H31" fill="none" stroke="var(--ink,#232927)"/>
+    <rect x="47" y="50" width="9" height="9" rx="1" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+  </g>
+  <text x="86" y="492" text-anchor="middle" font-size="15" font-weight="400" style="fill:var(--text,#494b48)">多年后，机器</text>
+  <text x="86" y="512" text-anchor="middle" font-size="15" font-weight="400" style="fill:var(--text,#494b48)">才赶上你。</text>
+  <text x="254" y="105" text-anchor="middle" font-size="18" font-weight="700" style="fill:var(--accent,#b9431f)">有了 AI 以后？</text>
+  <g transform="translate(218 119) scale(1)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.2">
+    <path d="M6 21L36 26 66 21V57L36 62 6 57Z" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <path d="M10 15Q24 13 36 20Q48 13 62 15V51Q47 50 36 57Q24 50 10 51ZM36 20V57" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M16 24L29 27M16 31L29 34M16 38L25 40M43 27L56 24M43 34L56 31M43 41L52 39" fill="none" stroke="var(--text,#494b48)" stroke-width="1.7"/>
+    <path d="M36 10V4M27 11L24 6M45 11L48 6" fill="none" stroke="var(--orange,#e56838)" stroke-width="2.5"/>
+  </g>
+  <text x="254" y="204" text-anchor="middle" font-size="15" font-weight="400" style="fill:var(--text,#494b48)">你开始学新手艺。</text>
+  <g transform="translate(254 237) rotate(90)" stroke="var(--orange,#e56838)" stroke-width="2.4" fill="none">
+    <path d="M0 0H19m-7 -6 7 6-7 6"/>
+  </g>
+  <g transform="translate(218 263) scale(1)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.2">
+    <path d="M6 60H64M11 60V53L17 48H34L41 53V60Z" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M18 48L10 26 35 10 53 24 48 32 34 23 23 30 32 48Z" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <circle cx="17" cy="27" r="7" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <circle cx="17" cy="27" r="2.3" fill="var(--ink,#232927)" stroke="none"/>
+    <circle cx="35" cy="17" r="7" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <circle cx="35" cy="17" r="2.3" fill="var(--ink,#232927)" stroke="none"/>
+    <circle cx="51" cy="28" r="7" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <circle cx="51" cy="28" r="2.3" fill="var(--ink,#232927)" stroke="none"/>
+    <path d="M51 35V40M46 51L42 44 46 40H56L60 44 56 51M21 55H31" fill="none" stroke="var(--ink,#232927)"/>
+    <rect x="47" y="50" width="9" height="9" rx="1" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+  </g>
+  <text x="254" y="348" text-anchor="middle" font-size="15" font-weight="400" style="fill:var(--text,#494b48)">AI 抢先学会了。</text>
+  <g transform="translate(254 381) rotate(90)" stroke="var(--orange,#e56838)" stroke-width="2.4" fill="none">
+    <path d="M0 0H19m-7 -6 7 6-7 6"/>
+  </g>
+  <g transform="translate(218 407) scale(1)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.2">
+    <path d="M25 50V60M11 60H38M3 60H69M37 41H65V60M42 36H59L64 20H47Z" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M13 45L9 24Q8 20 13 20H18Q22 20 23 25L26 41H37Q42 41 42 46V49H18Q13 49 13 45Z" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <path d="M30 9L42 21M42 9L30 21" fill="none" stroke="var(--orange,#e56838)" stroke-width="3.6"/>
+  </g>
+  <text x="254" y="492" text-anchor="middle" font-size="15" font-weight="400" style="fill:var(--text,#494b48)">培训还没结束，</text>
+  <text x="254" y="512" text-anchor="middle" font-size="15" font-weight="400" style="fill:var(--text,#494b48)">岗位已经没了。</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 636" width="340" height="636" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="0" y="0" width="340" height="636" rx="0" fill="var(--paper,#fcfaf5)" stroke="none"/>
+  <text x="170" y="30" text-anchor="middle" font-size="20" font-weight="700" style="fill:var(--ink,#232927)">What could a VR game</text>
+  <text x="170" y="55" text-anchor="middle" font-size="20" font-weight="700" style="fill:var(--ink,#232927)">teach AI about us?</text>
+  <path d="M10 72H330" fill="none" stroke="var(--line,#dcd9cf)"/>
+  <g transform="translate(67.69999999999999 82) scale(0.93)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.2">
+    <circle cx="157" cy="32" r="22" fill="var(--orange,#e56838)" stroke="none"/>
+    <path d="M3 81L37 32 57 55 87 13 134 67 166 41 213 82Z" fill="var(--line,#dcd9cf)" stroke="none"/>
+    <path d="M21 55L37 32 52 50M62 48L87 13 122 53M145 58L166 41 189 62" fill="none" stroke="var(--text,#494b48)" stroke-width="1.8"/>
+    <path d="M75 30L84 26 90 32 94 28 100 30M29 44L37 41 42 44" fill="none" stroke="var(--text,#494b48)" stroke-width="1.6"/>
+    <path d="M2 68L33 65 48 80 41 104 24 117 19 132H2M218 64L170 72 162 83 170 104 192 111 202 132H218" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M9 78L32 75 39 81M29 88L22 104M203 78L184 81 178 91M210 112L201 102" fill="none" stroke="var(--line,#dcd9cf)" stroke-width="3"/>
+    <g transform="translate(18 66) scale(0.8)" fill="none" stroke="var(--ink,#232927)" stroke-width="2">
+      <path d="M0 0V-13M-11 -8L-5 -19H-9L-3 -29H-6L0 -42 7 -29H4L10 -19H6L12 -8Z" fill="var(--ink,#232927)" stroke="var(--ink,#232927)"/>
+    </g>
+    <g transform="translate(35 69) scale(0.53)" fill="none" stroke="var(--ink,#232927)" stroke-width="2">
+      <path d="M0 0V-13M-11 -8L-5 -19H-9L-3 -29H-6L0 -42 7 -29H4L10 -19H6L12 -8Z" fill="var(--ink,#232927)" stroke="var(--ink,#232927)"/>
+    </g>
+    <g transform="translate(192 68) scale(0.77)" fill="none" stroke="var(--ink,#232927)" stroke-width="2">
+      <path d="M0 0V-13M-11 -8L-5 -19H-9L-3 -29H-6L0 -42 7 -29H4L10 -19H6L12 -8Z" fill="var(--ink,#232927)" stroke="var(--ink,#232927)"/>
+    </g>
+    <g transform="translate(209 66) scale(1.05)" fill="none" stroke="var(--ink,#232927)" stroke-width="2">
+      <path d="M0 0V-13M-11 -8L-5 -19H-9L-3 -29H-6L0 -42 7 -29H4L10 -19H6L12 -8Z" fill="var(--ink,#232927)" stroke="var(--ink,#232927)"/>
+    </g>
+    <path d="M39 73Q103 121 181 70L184 76Q105 129 37 79Z" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <path d="M39 76V43M181 74V40M39 46Q103 96 181 43M39 53Q103 103 181 50" fill="none" stroke="var(--ink,#232927)"/>
+    <path d="M53 56V82M70 64V90M89 69V95M109 70V96M129 68V93M148 62V88M166 53V79" fill="none" stroke="var(--ink,#232927)" stroke-width="1.7"/>
+    <path d="M70 108Q91 115 114 112M94 124Q117 127 137 119" fill="none" stroke="var(--orange,#e56838)" stroke-width="2.6"/>
+    <path d="M140 13Q145 10 149 16Q152 9 158 11M117 33Q122 31 126 36Q131 30 135 32" fill="none" stroke="var(--ink,#232927)" stroke-width="2"/>
+  </g>
+  <text x="170" y="231" text-anchor="middle" font-size="18" font-weight="700" style="fill:var(--ink,#232927)">The game sets the scene</text>
+  <text x="170" y="255" text-anchor="middle" font-size="15" font-weight="400" style="fill:var(--text,#494b48)">A narrow bridge sways over a ravine.</text>
+  <g transform="translate(67.69999999999999 306) scale(0.93)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.2">
+    <circle cx="115" cy="71" r="61" fill="color-mix(in srgb, var(--orange,#e56838) 11%, var(--paper,#fcfaf5))" stroke="none"/>
+    <path d="M140 76L160 91Q181 99 189 131H73L85 102 113 90 108 70Z" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M119 75L119 90 106 98Q135 117 155 89L141 82 139 66Z" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M91 50L84 66 92 68Q91 83 103 84Q122 84 132 68L144 65 149 34 118 21 93 32Z" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M93 29Q89 15 107 13Q118 3 131 12Q150 9 153 25Q169 33 155 55L144 72 134 68 134 48 111 36Z" fill="var(--ink,#232927)" stroke="var(--ink,#232927)"/>
+    <path d="M106 35L154 29 157 39 108 47Z" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <path d="M72 36Q73 31 79 31L111 34Q118 35 118 42L116 58Q115 65 108 64L78 60Q70 58 70 52Z" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <path d="M80 39L93 40M80 45L86 46" fill="none" stroke="var(--paper,#fcfaf5)" stroke-width="2.8"/>
+    <circle cx="136" cy="53" r="10" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <circle cx="136" cy="53" r="4" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <path d="M94 74L101 72M59 46H47M61 33L51 27M62 58L53 64" fill="none" stroke="var(--ink,#232927)" stroke-width="2.5"/>
+    <path d="M94 132L64 93 48 79Q43 76 41 80Q39 84 46 91L30 80Q23 77 24 84L30 91Q26 93 30 98L39 108 52 113 65 132" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M30 91L40 99M46 91L54 99M57 119L74 107M70 128L80 119" fill="none" stroke="var(--ink,#232927)"/>
+    <path d="M100 132L86 111Q82 98 99 96L108 98 123 122M163 131L154 114" fill="none" stroke="var(--ink,#232927)"/>
+    <path d="M155 80H169L175 70 182 95 190 57 197 80H215" fill="none" stroke="var(--orange,#e56838)" stroke-width="3.3"/>
+    <path d="M165 27L172 19M169 37L182 34M163 48L173 52" fill="none" stroke="var(--orange,#e56838)" stroke-width="2.5"/>
+  </g>
+  <text x="170" y="455" text-anchor="middle" font-size="18" font-weight="700" style="fill:var(--ink,#232927)">Sensors track your reaction</text>
+  <text x="170" y="479" text-anchor="middle" font-size="15" font-weight="400" style="fill:var(--text,#494b48)">You step back. Your pulse quickens.</text>
+  <g transform="translate(170 272) rotate(90)" stroke="var(--orange,#e56838)" stroke-width="2.4" fill="none">
+    <path d="M0 0H22m-7 -6 7 6-7 6"/>
+  </g>
+  <rect x="9" y="502" width="322" height="125" rx="10" fill="color-mix(in srgb, var(--orange,#e56838) 11%, var(--paper,#fcfaf5))" stroke="none"/>
+  <text x="170" y="534" text-anchor="middle" font-size="19" font-weight="700" style="fill:var(--accent,#b9431f)">What AI could learn</text>
+  <text x="170" y="562" text-anchor="middle" font-size="15" font-weight="400" style="fill:var(--text,#494b48)">By matching scenes to reactions across</text>
+  <text x="170" y="584" text-anchor="middle" font-size="15" font-weight="400" style="fill:var(--text,#494b48)">many games, AI could learn to predict</text>
+  <text x="170" y="606" text-anchor="middle" font-size="15" font-weight="400" style="fill:var(--text,#494b48)">when a player will hesitate.</text>
+</svg>

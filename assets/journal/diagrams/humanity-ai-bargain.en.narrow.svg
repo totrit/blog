@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 523" width="340" height="523" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="0" y="0" width="340" height="523" rx="0" fill="var(--paper,#fcfaf5)" stroke="none"/>
+  <text x="170" y="30" text-anchor="middle" font-size="20" font-weight="700" style="fill:var(--ink,#232927)">If AI does most of the work,</text>
+  <text x="170" y="55" text-anchor="middle" font-size="20" font-weight="700" style="fill:var(--ink,#232927)">who gets what?</text>
+  <path d="M10 74H330" fill="none" stroke="var(--line,#dcd9cf)"/>
+  <g transform="translate(24.8 89) scale(0.85)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.3">
+    <path d="M4 53H60M7 53V48H57V53M10 48V43H54V48M7 21L32 7 57 21V24H7Z" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <circle cx="32" cy="17" r="3" fill="var(--orange,#e56838)" stroke="none"/>
+    <path d="M10 25v17h5V25" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <path d="M23 25v17h5V25" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <path d="M36 25v17h5V25" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <path d="M49 25v17h5V25" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <path d="M32 7V0H45L42 3 45 6H33" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+  </g>
+  <text x="52" y="156" text-anchor="middle" font-size="14.5" font-weight="650" style="fill:var(--ink,#232927)">The state</text>
+  <g transform="translate(260.8 89) scale(0.85)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.3">
+    <path d="M4 53H60M10 52V17H28V52M24 52V6H54V52" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M16 24V27M16 33V36M16 42V45M33 51V43H45V51" fill="none" stroke="var(--ink,#232927)"/>
+    <rect x="31" y="16" width="16" height="16" rx="2" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <path d="M36 12V16M42 12V16M36 32V36M42 32V36M27 21H31M27 27H31M47 21H51M47 27H51" fill="none" stroke="var(--ink,#232927)"/>
+    <rect x="36" y="21" width="6" height="6" rx="1" fill="var(--paper,#fcfaf5)" stroke="none"/>
+  </g>
+  <text x="288" y="156" text-anchor="middle" font-size="14.5" font-weight="650" style="fill:var(--ink,#232927)">AI firms</text>
+  <text x="170" y="108" text-anchor="middle" font-size="14.5" font-weight="700" style="fill:var(--accent,#b9431f)">Share power</text>
+  <g transform="translate(91 122) rotate(0)" stroke="var(--orange,#e56838)" stroke-width="2.4" fill="none">
+    <path d="M0 0H158m-7 -6 7 6-7 6M7 -6 0 0 7 6"/>
+  </g>
+  <text x="170" y="184" text-anchor="middle" font-size="14.5" font-weight="400" style="fill:var(--text,#494b48)">The state keeps control. Companies gain</text>
+  <text x="170" y="205" text-anchor="middle" font-size="14.5" font-weight="400" style="fill:var(--text,#494b48)">political influence and natural resources.</text>
+  <path d="M10 222H330" fill="none" stroke="var(--line,#dcd9cf)"/>
+  <g transform="translate(24.8 237) scale(0.85)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.3">
+    <path d="M4 53H60M7 53V48H57V53M10 48V43H54V48M7 21L32 7 57 21V24H7Z" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <circle cx="32" cy="17" r="3" fill="var(--orange,#e56838)" stroke="none"/>
+    <path d="M10 25v17h5V25" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <path d="M23 25v17h5V25" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <path d="M36 25v17h5V25" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <path d="M49 25v17h5V25" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <path d="M32 7V0H45L42 3 45 6H33" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+  </g>
+  <text x="52" y="304" text-anchor="middle" font-size="14.5" font-weight="650" style="fill:var(--ink,#232927)">The state</text>
+  <g transform="translate(260.8 237) scale(0.85)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.3">
+    <path d="M3 49v-6q0-12 12-12t12 12v6Z" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <circle cx="15" cy="23" r="7" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M37 49v-6q0-12 12-12t12 12v6Z" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <circle cx="49" cy="23" r="7" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M16 53V43Q16 29 32 29T48 43V53Z" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <circle cx="32" cy="18" r="10" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M24 15Q32 18 37 12L42 17M24 53V45M40 53V45" fill="none" stroke="var(--ink,#232927)"/>
+  </g>
+  <text x="288" y="304" text-anchor="middle" font-size="14.5" font-weight="650" style="fill:var(--ink,#232927)">People</text>
+  <text x="170" y="256" text-anchor="middle" font-size="14.5" font-weight="700" style="fill:var(--accent,#b9431f)">Pays a basic income</text>
+  <g transform="translate(91 270) rotate(0)" stroke="var(--orange,#e56838)" stroke-width="2.4" fill="none">
+    <path d="M0 0H158m-7 -6 7 6-7 6"/>
+  </g>
+  <text x="170" y="332" text-anchor="middle" font-size="14.5" font-weight="400" style="fill:var(--text,#494b48)">Everyone can afford food and clothing,</text>
+  <text x="170" y="353" text-anchor="middle" font-size="14.5" font-weight="400" style="fill:var(--text,#494b48)">even without a job.</text>
+  <path d="M10 370H330" fill="none" stroke="var(--line,#dcd9cf)"/>
+  <g transform="translate(24.8 385) scale(0.85)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.3">
+    <path d="M3 49v-6q0-12 12-12t12 12v6Z" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <circle cx="15" cy="23" r="7" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M37 49v-6q0-12 12-12t12 12v6Z" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <circle cx="49" cy="23" r="7" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M16 53V43Q16 29 32 29T48 43V53Z" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <circle cx="32" cy="18" r="10" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M24 15Q32 18 37 12L42 17M24 53V45M40 53V45" fill="none" stroke="var(--ink,#232927)"/>
+  </g>
+  <text x="52" y="452" text-anchor="middle" font-size="14.5" font-weight="650" style="fill:var(--ink,#232927)">People</text>
+  <g transform="translate(260.8 385) scale(0.85)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.3">
+    <path d="M4 53H60M10 52V17H28V52M24 52V6H54V52" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M16 24V27M16 33V36M16 42V45M33 51V43H45V51" fill="none" stroke="var(--ink,#232927)"/>
+    <rect x="31" y="16" width="16" height="16" rx="2" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <path d="M36 12V16M42 12V16M36 32V36M42 32V36M27 21H31M27 27H31M47 21H51M47 27H51" fill="none" stroke="var(--ink,#232927)"/>
+    <rect x="36" y="21" width="6" height="6" rx="1" fill="var(--paper,#fcfaf5)" stroke="none"/>
+  </g>
+  <text x="288" y="452" text-anchor="middle" font-size="14.5" font-weight="650" style="fill:var(--ink,#232927)">AI firms</text>
+  <text x="170" y="404" text-anchor="middle" font-size="14.5" font-weight="700" style="fill:var(--accent,#b9431f)">Provide training data</text>
+  <g transform="translate(91 418) rotate(0)" stroke="var(--orange,#e56838)" stroke-width="2.4" fill="none">
+    <path d="M0 0H158m-7 -6 7 6-7 6"/>
+  </g>
+  <text x="170" y="480" text-anchor="middle" font-size="14.5" font-weight="400" style="fill:var(--text,#494b48)">People find purpose. Companies improve</text>
+  <text x="170" y="501" text-anchor="middle" font-size="14.5" font-weight="400" style="fill:var(--text,#494b48)">their AI. The state faces less unrest.</text>
+</svg>

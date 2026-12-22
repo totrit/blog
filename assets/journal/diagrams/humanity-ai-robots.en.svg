@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 365" width="640" height="365" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="0" y="0" width="640" height="365" rx="0" fill="var(--paper,#fcfaf5)" stroke="none"/>
+  <text x="320" y="38" text-anchor="middle" font-size="24" font-weight="700" style="fill:var(--ink,#232927)">How fast is robotics advancing?</text>
+  <path d="M20 60H620M320 79V214" fill="none" stroke="var(--line,#dcd9cf)"/>
+  <g transform="translate(27 71) scale(0.93)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.3">
+    <path d="M5 62H91" fill="none" stroke="var(--line,#dcd9cf)" stroke-width="2"/>
+    <path d="M23 30L37 45 31 60H36L44 43 34 28M63 29L74 43 69 60H74L82 42 75 28" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <rect x="12" y="18" width="68" height="19" rx="7" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <path d="M18 24H51M18 29H39M69 20L78 12H87L90 24 80 31H71Z" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <circle cx="83" cy="19" r="2.6" fill="var(--ink,#232927)" stroke="none"/>
+    <path d="M19 29L7 45 13 61H18L15 46 28 33M57 29L46 44 54 61H59L54 45 67 33" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <circle cx="23" cy="31" r="5" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <circle cx="23" cy="31" r="2" fill="var(--ink,#232927)" stroke="none"/>
+    <circle cx="62" cy="31" r="5" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <circle cx="62" cy="31" r="2" fill="var(--ink,#232927)" stroke="none"/>
+    <path d="M93 11L97 7M95 17H101" fill="none" stroke="var(--orange,#e56838)" stroke-width="2.5"/>
+  </g>
+  <text x="135" y="103" text-anchor="start" font-size="27" font-weight="700" style="fill:var(--ink,#232927)">28 years</text>
+  <text x="135" y="125" text-anchor="start" font-size="15" font-weight="600" style="fill:var(--accent,#b9431f)">1992–2020</text>
+  <text x="162" y="168" text-anchor="middle" font-size="15.5" font-weight="400" style="fill:var(--text,#494b48)">From Boston Dynamics’ founding</text>
+  <text x="162" y="190" text-anchor="middle" font-size="15.5" font-weight="400" style="fill:var(--text,#494b48)">to the launch of its robot dog Spot</text>
+  <g transform="translate(343 71) scale(0.93)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.3">
+    <path d="M37 29V18Q37 9 45 9H55Q63 9 63 18V29L56 35H43Z" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <rect x="39" y="16" width="22" height="8" rx="3" fill="var(--ink,#232927)" stroke="none"/>
+    <path d="M44 20H55" fill="none" stroke="var(--orange,#e56838)" stroke-width="2.5"/>
+    <path d="M44 34V40H56V34M19 61V50Q19 41 27 41H73Q81 41 81 50V61" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <path d="M26 61L30 43 42 38H58L70 43 74 61M34 45L39 61H61L66 45" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M41 44H59L56 52H44Z" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <path d="M13 62H87" fill="none" stroke="var(--ink,#232927)"/>
+    <path d="M33 10L29 5M67 10L71 5M50 4V0" fill="none" stroke="var(--orange,#e56838)" stroke-width="2.5"/>
+  </g>
+  <text x="451" y="103" text-anchor="start" font-size="27" font-weight="700" style="fill:var(--ink,#232927)">11 years</text>
+  <text x="451" y="125" text-anchor="start" font-size="15" font-weight="600" style="fill:var(--accent,#b9431f)">2013–2024</text>
+  <text x="478" y="168" text-anchor="middle" font-size="15.5" font-weight="400" style="fill:var(--text,#494b48)">From the debut of the hydraulic</text>
+  <text x="478" y="190" text-anchor="middle" font-size="15.5" font-weight="400" style="fill:var(--text,#494b48)">humanoid Atlas to its retirement</text>
+  <rect x="9" y="226" width="622" height="130" rx="10" fill="color-mix(in srgb, var(--orange,#e56838) 11%, var(--paper,#fcfaf5))" stroke="none"/>
+  <g transform="translate(29 237) scale(1.06)" fill="none" stroke="var(--ink,#232927)" stroke-width="2.3">
+    <circle cx="56" cy="52" r="47" fill="var(--paper,#fcfaf5)" stroke="none"/>
+    <path d="M47 46Q39 43 40 34C41 21 48 9 55 9S70 24 70 34Q70 46 57 47Z" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <path d="M47 31Q48 24 52 21" fill="none" stroke="var(--paper,#fcfaf5)" stroke-width="3"/>
+    <path d="M6 67L24 51 40 71 23 90Z" fill="var(--line,#dcd9cf)" stroke="var(--ink,#232927)"/>
+    <path d="M19 56L32 43 44 49H66Q76 50 74 57L88 42Q98 40 95 49L76 70Q70 76 60 76H36Z" fill="var(--paper,#fcfaf5)" stroke="var(--ink,#232927)"/>
+    <path d="M74 57L69 61H48M57 50V60M81 50L87 56M35 49L45 59M14 68L24 78" fill="none" stroke="var(--ink,#232927)"/>
+    <circle cx="35" cy="65" r="5" fill="var(--orange,#e56838)" stroke="var(--ink,#232927)"/>
+    <path d="M29 21L22 17M35 12L31 5M78 19L85 13M78 29H87" fill="none" stroke="var(--orange,#e56838)" stroke-width="2.6"/>
+  </g>
+  <text x="165" y="262" text-anchor="start" font-size="21" font-weight="700" style="fill:var(--accent,#b9431f)">New skills in months</text>
+  <text x="165" y="290" text-anchor="start" font-size="16" font-weight="400" style="fill:var(--text,#494b48)">Since ChatGPT arrived in late 2022, humanoid robots have</text>
+  <text x="165" y="311" text-anchor="start" font-size="16" font-weight="400" style="fill:var(--text,#494b48)">shown off new skills every few months. Tesla’s Optimus</text>
+  <text x="165" y="332" text-anchor="start" font-size="16" font-weight="400" style="fill:var(--text,#494b48)">holds an egg. Unitree’s robots dance.</text>
+</svg>
