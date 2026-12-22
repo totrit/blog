@@ -45,6 +45,9 @@
   {% endif %}
   <link rel="stylesheet" href="{{ '/assets/journal/typography.css' | relative_url }}">
   <script defer src="{{ '/assets/journal/journal.js' | relative_url }}"></script>
+  {% if page.url == '/' or page.collection == 'notes' %}
+    <script defer src="{{ '/assets/journal/photos.js' | relative_url }}"></script>
+  {% endif %}
   {% if site.journal.waline_url and site.journal.waline_url != '' %}
     {% if page.url == '/' or page.collection == 'posts' or page.collection == 'notes' %}
       <link rel="stylesheet" href="{{ '/assets/journal/feedback.css' | relative_url }}">

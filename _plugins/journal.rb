@@ -33,8 +33,49 @@ module JournalCode
   end
 end
 
+module JournalPhotos
+  RUN = %r{(?:<p>(?:\s*<img [^>]*>\s*)+</p>\s*)+}
+
+  # Gather a note's photos into one gallery of thumbnails, each linking to the full image.
+  def self.gallery(site, html)
+    html.gsub(RUN) do |run|
+      photos = run.scan(/<img [^>]*>/).map do |image|
+        src = image[/\ssrc="([^"]*)"/, 1]
+        alt = image[/\salt="([^"]*)"/, 1]
+        size = dimensions(site, src)
+        size = size ? %( width="#{size[0]}" height="#{size[1]}") : ''
+        %(<a class="photo" href="#{src}"><img src="#{src}" alt="#{alt}"#{size} loading="lazy" decoding="async"></a>)
+      end
+      %(<div class="photos" data-count="#{photos.size}">#{photos.join}</div>\n)
+    end
+  end
+
+  # Read the pixel size from a JPEG or PNG header so thumbnails keep their shape while loading.
+  def self.dimensions(site, src)
+    path = site.in_source_dir(src.to_s)
+    return unless src.to_s.start_with?('/') && File.file?(path)
+
+    File.open(path, 'rb') do |file|
+      header = file.read(24).to_s
+      return header[16, 8].unpack('NN') if header.start_with?("\x89PNG".b)
+      return unless header.start_with?("\xFF\xD8".b)
+
+      file.seek(2)
+      while (marker, length = file.read(4)&.unpack('nn')) && marker.to_i >> 8 == 0xFF
+        if (0xFFC0..0xFFCF).cover?(marker) && ![0xFFC4, 0xFFC8, 0xFFCC].include?(marker)
+          height, width = file.read(5).unpack('xnn')
+          return [width, height]
+        end
+        file.seek(length - 2, IO::SEEK_CUR)
+      end
+    end
+    nil
+  end
+end
+
 Jekyll::Hooks.register %i[posts notes], :post_convert do |entry|
   entry.content = JournalCode.lines(entry.content)
+  entry.content = JournalPhotos.gallery(entry.site, entry.content) if entry.collection.label == 'notes'
 end
 
 Jekyll::Hooks.register :site, :post_read do |site|

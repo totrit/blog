@@ -3,6 +3,7 @@ import { Buffer } from 'node:buffer';
 const repository = 'totrit/blog';
 const branch = 'main';
 const photoPrefix = 'data:image/jpeg;base64,';
+const maxPhotos = 4;
 
 function timestamp() {
   const date = new Intl.DateTimeFormat('sv-SE', {
@@ -15,21 +16,24 @@ function timestamp() {
 }
 
 export async function publish(input, token) {
-  const { id, text, language, photo, alt } = input ?? {};
+  const { id, text, language } = input ?? {};
+  // An editor opened before notes could hold several photos still sends one photo and its description.
+  const photos = input?.photos ?? (input?.photo ? [{ src: input.photo, alt: input.alt }] : []);
   const invalid = () => Response.json({ error: 'invalid' }, { status: 400 });
   if (typeof id !== 'string' || !/^[a-f0-9]{32}$/.test(id) || typeof text !== 'string' || !text.trim() || text.length > 10000 ||
-      !['en', 'zh-Hans'].includes(language) || typeof alt !== 'string' || alt.length > 200) return invalid();
+      !['en', 'zh-Hans'].includes(language) || !Array.isArray(photos) || photos.length > maxPhotos) return invalid();
 
   const slug = `note-${id}`;
   const path = `_notes/${slug}.md`;
   const additions = [];
   let body = text.trim();
-  if (photo !== null) {
-    if (typeof photo !== 'string' || !photo.startsWith(photoPrefix) || photo.length > 1800000) return invalid();
-    const contents = photo.slice(photoPrefix.length);
+  for (const [index, photo] of photos.entries()) {
+    const { src, alt } = photo ?? {};
+    if (typeof src !== 'string' || !src.startsWith(photoPrefix) || src.length > 1800000 || typeof alt !== 'string' || alt.length > 200) return invalid();
+    const contents = src.slice(photoPrefix.length);
     const image = Buffer.from(contents, 'base64');
     if (image.length < 4 || image.readUInt16BE(0) !== 0xffd8 || image.readUInt16BE(image.length - 2) !== 0xffd9) return invalid();
-    const imagePath = `assets/img/notes/${slug}.jpg`;
+    const imagePath = `assets/img/notes/${slug}${photos.length > 1 ? `-${index + 1}` : ''}.jpg`;
     additions.push({ path: imagePath, contents });
     body += `\n\n![${alt.replace(/[\r\n]/g, ' ').replace(/[\\[\]]/g, '\\$&')}](/${imagePath})`;
   }

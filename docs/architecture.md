@@ -33,11 +33,11 @@ The [journal layout](../_layouts/journal.html) loads Cloudflare Web Analytics on
 
 ## Post a note from your phone
 
-After [setup](#private-editor-setup), open [Kiwi Hops Admin](https://admin.kiwihops.com/) in your phone browser and add it to your home screen. Sign in with Google, choose **Write**, write or dictate a note, optionally attach one photo with a description, and tap **Publish**. Auto selects Simplified Chinese for text containing Han characters, English otherwise. Use the selector to override it. No GitHub app is required.
+After [setup](#private-editor-setup), open [Kiwi Hops Admin](https://admin.kiwihops.com/) in your phone browser and add it to your home screen. Sign in with Google, choose **Write**, write or dictate a note, optionally attach up to four photos, each with its own description, and tap **Publish**. Auto selects Simplified Chinese for text containing Han characters, English otherwise. Use the selector to override it. No GitHub app is required.
 
-The [editor](../tools/writer/public/) saves one draft (including the compressed photo) in this browser's local storage. It does not sync, and signing out does **not** clear the draft. Use **Discard** on a shared device. Clearing browser data can lose it. Only publish material you are happy to have in Git history.
+The [editor](../tools/writer/public/) saves one draft (including the compressed photos) in this browser's local storage. It does not sync, and signing out does **not** clear the draft. Use **Discard** on a shared device. Clearing browser data can lose it. Only publish material you are happy to have in Git history.
 
-The [publisher](../tools/writer/publish.js) creates `_notes/note-<id>.md` and optionally `assets/img/notes/note-<id>.jpg` together on `main`. The Sydney timestamp and language are in Markdown. The commit triggers the existing Pages push workflow. If the connection drops, retry the unchanged draft; its ID prevents duplicate commits. Once committed, check **Build and Deploy** rather than posting again. When editing a published note’s Markdown, keep the filename so its URL and discussion stay intact.
+The [publisher](../tools/writer/publish.js) creates `_notes/note-<id>.md` and any photos together on `main`: `assets/img/notes/note-<id>.jpg` for one photo, or `note-<id>-1.jpg`, `note-<id>-2.jpg` and so on for several. The journal shows a note's photos as small previews that open full size. The Sydney timestamp and language are in Markdown. The commit triggers the existing Pages push workflow. If the connection drops, retry the unchanged draft; its ID prevents duplicate commits. Once committed, check **Build and Deploy** rather than posting again. When editing a published note’s Markdown, keep the filename so its URL and discussion stay intact.
 
 ### Moderate comments
 

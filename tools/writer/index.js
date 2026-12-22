@@ -30,7 +30,7 @@ async function handle(request, env) {
     if (request.method !== 'POST' || request.headers.get('Origin') !== origin) return new Response(null, { status: 403 });
     if (request.headers.get('Content-Type') !== 'application/json') return new Response(null, { status: 415 });
     const size = Number(request.headers.get('Content-Length'));
-    if (!size || size > (comments ? 512 : 1900000)) return new Response(null, { status: 413 });
+    if (!size || size > (comments ? 512 : 2500000)) return new Response(null, { status: 413 });
     const input = await request.json().catch(() => null);
     if (comments) return moderate(env.WALINE, input);
     if (!env.GITHUB_TOKEN) return Response.json({ error: 'setup' }, { status: 503 });
