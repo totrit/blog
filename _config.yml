@@ -14,7 +14,6 @@ journal:
   waline_url:
   sketches:
     au-bond-dispute-hearing: hearing.svg
-    arduino-experiment-percussion-lock: board.svg
     humanity-with-ai: robot.svg
     nz-au-work-experience: commute.svg
     virtual-backend: backend.svg
