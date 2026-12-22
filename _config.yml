@@ -80,6 +80,8 @@ exclude:
   - tools
   - vendor
   - README.md
+  - AGENTS.md
+  - CLAUDE.md
   - LICENSE
   - Gemfile
   - Gemfile.lock
