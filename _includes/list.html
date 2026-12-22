@@ -8,17 +8,18 @@
   {% assign link = entry.url | relative_url %}
   {% assign language = entry.lang | default: site.lang %}
   {% assign translation = entry.translation %}
+  {% capture languages %}{{ language }}{% if translation %} {{ translation.lang }}{% endif %}{% endcapture %}
   {% if include.archive %}
     {% assign year = entry.date | date: '%Y' %}
     {% if year != previous_year %}<h2>{{ year }}</h2>{% endif %}
     {% assign previous_year = year %}
-    <a class="archive-row" href="{{ link }}">
+    <a class="archive-row" href="{{ link }}" data-languages="{{ languages }}">
       {% include meta.html entry=entry %}
       <span lang="{{ language }}"{% if translation %} data-locale="{{ language }}"{% endif %}>{% if entry.collection == 'notes' %}{{ entry.content | markdownify | strip_html | normalize_whitespace | truncate: 90 | escape_once }}{% else %}{{ entry.title | escape }}{% endif %}</span>
       {% if translation %}<span lang="{{ translation.lang }}" data-locale="{{ translation.lang }}" hidden>{{ translation.title | escape }}</span>{% endif %}
     </a>
   {% else %}
-    <article class="entry" data-kind="{{ entry.collection }}">
+    <article class="entry" data-kind="{{ entry.collection }}" data-languages="{{ languages }}">
       <div class="meta">{% include meta.html entry=entry date_only=true %}</div>
       {% if entry.collection == 'notes' %}
         <div class="thought" lang="{{ language }}">{{ entry.content }}</div>

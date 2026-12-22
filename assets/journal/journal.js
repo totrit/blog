@@ -78,6 +78,33 @@ if (share) {
   });
 }
 
+// Readers in English see only entries they can read; readers in Chinese see everything.
+function readable(element) {
+  return document.body.lang !== 'en' || element.dataset.languages.split(' ').includes('en');
+}
+
+// Archive and topic lists keep everything when none of it is in English, rather than showing an empty page.
+function filterArchive() {
+  const rows = [...document.querySelectorAll('.archive-row[data-languages]')];
+  const filtering = rows.some(readable);
+  for (const row of rows) row.hidden = filtering && !readable(row);
+  for (const year of document.querySelectorAll('.inner > h2')) {
+    let row = year.nextElementSibling;
+    let visible = false;
+    for (; row?.matches('.archive-row'); row = row.nextElementSibling) visible ||= !row.hidden;
+    year.hidden = !visible;
+  }
+  for (const topic of document.querySelectorAll('.topics li[data-english]')) {
+    const count = topic.querySelector('span');
+    count.dataset.original ??= count.textContent;
+    const english = document.body.lang === 'en';
+    count.textContent = english ? topic.dataset.english : count.dataset.original;
+    topic.hidden = english && topic.dataset.english === '0';
+  }
+}
+filterArchive();
+document.addEventListener('journal-language', filterArchive);
+
 const toolbar = document.querySelector('.toolbar');
 if (toolbar) {
   const buttons = toolbar.querySelectorAll('[data-filter]');
@@ -127,14 +154,16 @@ if (toolbar) {
     for (const { element, preview, summaries, content, metadata } of entries) {
       const match = preview.includes(query);
       const position = match ? -1 : content.toLowerCase().indexOf(query);
-      element.hidden = (filter !== 'all' && element.dataset.kind !== filter) ||
+      element.hidden = !readable(element) || (filter !== 'all' && element.dataset.kind !== filter) ||
         (!match && position < 0 && !metadata.includes(query));
       for (const { summary, opening } of summaries) {
         summary.textContent = position < 0 ? opening : excerpt(content, position, query.length);
       }
     }
     empty.hidden = entries.some(({ element }) => !element.hidden);
-    if (filter === 'notes' && !query) empty.textContent = journalUI.text('No notes yet.', '还没有短记。');
+    const untranslated = entries.some(({ element }) => !readable(element) && (filter === 'all' || element.dataset.kind === filter));
+    if (!query && untranslated) empty.textContent = 'Nothing in English here yet. Choose 中文 above to see entries in Chinese.';
+    else if (filter === 'notes' && !query) empty.textContent = journalUI.text('No notes yet.', '还没有短记。');
     else if (indexState === 'loading') empty.textContent = journalUI.text('Searching full entries…', '正在搜索全文…');
     else if (indexState === 'offline') empty.textContent = journalUI.text('No matches in titles, previews or notes. Full-text search is unavailable.', '标题、摘要和短记中没有匹配结果。暂时无法搜索全文。');
     else empty.textContent = journalUI.text('No matching entries. Try another search or filter.', '没有找到匹配的日志，试试其他关键词或筛选条件。');

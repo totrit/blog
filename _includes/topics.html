@@ -4,7 +4,12 @@
   <ul class="topics">
     {% for topic in topics %}
       {% assign slug = topic[0] | slugify %}
-      <li><a href="{{ page.url | append: slug | append: '/' | relative_url }}">{{ topic[0] | escape }} <span>{{ topic[1].size }}</span></a></li>
+      {% assign english = 0 %}
+      {% for entry in topic[1] %}
+        {% assign language = entry.lang | default: site.lang %}
+        {% if language == 'en' or entry.translation.lang == 'en' %}{% assign english = english | plus: 1 %}{% endif %}
+      {% endfor %}
+      <li data-english="{{ english }}"><a href="{{ page.url | append: slug | append: '/' | relative_url }}">{{ topic[0] | escape }} <span>{{ topic[1].size }}</span></a></li>
     {% endfor %}
   </ul>
 </section>
