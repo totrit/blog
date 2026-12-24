@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 368" width="640" height="368" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" fill="#232927" stroke-linecap="round" stroke-linejoin="round">
+  <g fill="#6c6b62" font-size="13" font-weight="600">
+    <text class="title" x="4" y="16">Test result</text>
+    <text class="title" x="102" y="16">Good release</text>
+    <text class="title" x="525" y="16" text-anchor="end">Bad release</text>
+    <text class="title" x="592" y="16" text-anchor="middle">Candidates</text>
+  </g>
+  <g transform="translate(102 42)" fill="none">
+    <path class="frame" stroke="#dcd9cf" stroke-width="3" stroke-dasharray="0 9" d="M0 0H423M0 46H423M0 92H423M0 138H423M0 184H423M0 230H423M0 276H423"/>
+    <path class="edge" stroke="#6c6b62" stroke-width="4" stroke-dasharray="0 9" d="M0 0H423M0 46H207M99 92H207M99 138H153M126 184H153M126 230H144M135 276H144"/>
+    <path class="edge" stroke="#6c6b62" stroke-width="2" d="M0 -6V6M423 -6V6M0 40V52M207 86V98M99 132V144M153 178V190M126 224V236M144 270V282"/>
+    <path class="accent" stroke="#e56838" stroke-width="1.8" stroke-dasharray="4 5" d="M207 0V46L99 92 153 138 126 184 144 230 135 276"/>
+    <g stroke="#e56838" stroke-width="2.5" fill="#f9e8da">
+      <path class="accent" d="M201 40L213 52M213 40L201 52M147 132L159 144M159 132L147 144M138 224L150 236M150 224L138 236"/>
+      <circle class="note" cx="99" cy="92" r="6"/>
+      <circle class="note" cx="126" cy="184" r="6"/>
+      <circle class="note" cx="135" cy="276" r="5"/>
+    </g>
+  </g>
+  <text class="title" x="4" y="47" fill="#6c6b62">Start</text>
+  <text x="4" y="93">23 bad</text>
+  <text x="4" y="139">11 good</text>
+  <text x="4" y="185">17 bad</text>
+  <text x="4" y="231">14 good</text>
+  <text x="4" y="277">16 bad</text>
+  <text x="4" y="323">15 good</text>
+  <g text-anchor="middle">
+    <text x="592" y="47">1–47</text>
+    <text x="592" y="93">1–23</text>
+    <text x="592" y="139">12–23</text>
+    <text x="592" y="185">12–17</text>
+    <text x="592" y="231">15–17</text>
+    <text x="592" y="277">15–16</text>
+    <text x="592" y="323" font-weight="600">16</text>
+  </g>
+  <path class="edge" stroke="#6c6b62" fill="none" d="M237 328V350H224"/>
+  <path class="accent" stroke="#e56838" fill="none" d="M246 328V350H259"/>
+  <text x="214" y="355" text-anchor="end">15 · Last good</text>
+  <text x="269" y="355" font-weight="600">16 · First bad</text>
+</svg>
